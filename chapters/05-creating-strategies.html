@@ -1,0 +1,124 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Creating strategies | Learning Quant at the age of 50"><title>Creating strategies | Learning Quant at the age of 50</title><link rel="stylesheet" href="../assets/css/site.css"><script defer src="../assets/js/labs.js"></script><script defer src="../assets/js/site.js"></script><noscript><style>.sidebar input,.sidebar .filter-label,.search-results,.read-toggle,.mobile-menu{display:none!important}@media(max-width:760px){.sidebar{display:block;position:static;width:100%;max-height:none;box-shadow:none;border:0;border-bottom:1px solid var(--line)}.page{padding-top:30px}}</style></noscript></head><body data-page="chapters/05-creating-strategies.html"><a class="skip" href="#main">Skip to content</a><div class="mobile-menu"><strong>Learning Quant</strong><button aria-controls="sidebar" aria-expanded="false" id="menu">Contents</button></div><div aria-hidden="true" class="progress" id="progress"></div><aside class="sidebar" id="sidebar"><div class="brand">Learning Quant<small class="brand-age">At the age of 50</small><small class="brand-byline">A living resource by <a href="https://prodllmsignals.substack.com/about" rel="noopener noreferrer" target="_blank">Prakash Jothiramalingam</a></small></div><label class="filter-label" for="search">Find a concept</label><input id="search" placeholder="e.g. order flow, VWAP" type="search"/><div aria-live="polite" class="search-results" id="search-results"></div><nav aria-label="Chapters"><div class="navgroup"><h3>Introduction</h3><a class="intro-nav" href="../index.html" data-page="index.html"><span>Why this?</span></a></div><div class="navgroup"><h3>Foundations</h3><a class="" href="01-what-is-quant.html" data-page="chapters/01-what-is-quant.html"><span class="navnum">01</span><span>The world of Quant</span></a><a class="" href="02-foundations.html" data-page="chapters/02-foundations.html"><span class="navnum">02</span><span>Mathematics and finance</span></a><a class="" href="03-how-markets-work.html" data-page="chapters/03-how-markets-work.html"><span class="navnum">03</span><span>How markets work</span></a></div><div class="navgroup"><h3>Thinking and research</h3><a class="" href="04-connecting-indicators.html" data-page="chapters/04-connecting-indicators.html"><span class="navnum">04</span><span>Connecting the indicators</span></a><a class="active" href="05-creating-strategies.html" data-page="chapters/05-creating-strategies.html" aria-current="page"><span class="navnum">05</span><span>Creating strategies</span></a><a class="" href="06-science-of-research.html" data-page="chapters/06-science-of-research.html"><span class="navnum">06</span><span>The science of research</span></a><a class="" href="07-testing-and-evaluations.html" data-page="chapters/07-testing-and-evaluations.html"><span class="navnum">07</span><span>Testing and evaluations</span></a></div><div class="navgroup"><h3>Tools and technology</h3><a class="" href="08-technology-and-tools.html" data-page="chapters/08-technology-and-tools.html"><span class="navnum">08</span><span>Platforms and libraries</span></a><a class="" href="09-observability.html" data-page="chapters/09-observability.html"><span class="navnum">09</span><span>Observability</span></a><a class="" href="10-ai-machine-learning-llms.html" data-page="chapters/10-ai-machine-learning-llms.html"><span class="navnum">10</span><span>AI, ML and LLMs</span></a></div><div class="navgroup"><h3>Trading</h3><a class="" href="11-risk.html" data-page="chapters/11-risk.html"><span class="navnum">11</span><span>Understanding risk</span></a><a class="" href="12-research-to-trading.html" data-page="chapters/12-research-to-trading.html"><span class="navnum">12</span><span>From research to trading</span></a><a class="" href="13-human-side.html" data-page="chapters/13-human-side.html"><span class="navnum">13</span><span>The human side</span></a></div><div class="navgroup"><h3>Continue learning</h3><a class="" href="14-learning-paths.html" data-page="chapters/14-learning-paths.html"><span class="navnum">14</span><span>Learning paths</span></a><a class="" href="15-books-and-resources.html" data-page="chapters/15-books-and-resources.html"><span class="navnum">15</span><span>Books and resources</span></a><a class="" href="16-my-learning-journey.html" data-page="chapters/16-my-learning-journey.html"><span class="navnum">16</span><span>My journey</span></a><a class="" href="17-glossary.html" data-page="chapters/17-glossary.html"><span class="navnum">17</span><span>Glossary</span></a></div></nav></aside><div class="page"><main class="article" id="main"><div class="mast"><strong>Learning resource</strong><button aria-pressed="false" class="read-toggle" id="read-toggle">Reading mode</button></div><div id="chapter-content"><h2 class="chapter-heading" data-chapter="Chapter 05" id="5-the-art-of-creating-trading-strategies"><span class="chapter-prefix">5. </span>The art of creating trading strategies</h2><p>The same musical notes can be used to compose completely different pieces. A limited number of ideas about how markets behave can similarly lead to hundreds of strategies, depending on what we trade, the time horizon, the evidence we use, and how we manage risk and execution. Creativity is personal; a profitable edge is not guaranteed by originality.</p><figure><img alt="Hand-drawn overview of analytical approaches and strategy ideas" decoding="async" height="741" loading="lazy" src="../assets/images/strategy-approaches.png" width="1536"/><figcaption><span class="fig-number">Figure 7.</span>Hand-drawn overview of analytical approaches and strategy ideas</figcaption></figure><figure><img alt="Illustrative holding horizons with a separate distinction for high-frequency trading" decoding="async" height="220" loading="lazy" src="../assets/images/holding-horizons.svg" width="1000"/><figcaption><span class="fig-number">Figure 8.</span>Illustrative holding horizons with a separate distinction for high-frequency trading</figcaption></figure><p><em>Reading note for this illustration:</em> fundamental and technical analysis are sources and ways of analysing evidence; quantitative methods can use both. The categories overlap. The separate horizon illustration is a rough guide: high-frequency trading is an execution and trading style, not a strict holding-period category. The strategy examples are not mutually exclusive, and relative value is broader than strict arbitrage. Illustration adapted from the strategy landscape shared from QuantInsti, with additional examples.</p><h3 id="start-with-the-underlying-idea">Start with the underlying idea</h3><div aria-label="Scrollable reference table" class="table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Family</th>
+<th>Hypothesis</th>
+<th>A concrete investigation</th>
+<th>What can go wrong</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Time-series momentum</td>
+<td>An asset's own recent direction tends to persist over a given horizon</td>
+<td>Compare forward returns after positive vs negative trailing returns</td>
+<td>Reversals, trend changes, whipsaws</td>
+</tr>
+<tr>
+<td>Cross-sectional momentum</td>
+<td>Recent relative winners may outperform relative losers</td>
+<td>Rank comparable securities by past performance; test future ranked returns</td>
+<td>Crowding, crashes, exposures, turnover</td>
+</tr>
+<tr>
+<td>Trend following</td>
+<td>Sustained price trends can be captured by directional rules</td>
+<td>Test a moving-average or channel rule across instruments</td>
+<td>Long flat markets and frequent small losses</td>
+</tr>
+<tr>
+<td>Mean reversion</td>
+<td>A temporary deviation from a reference level may reverse</td>
+<td>Test spread or price deviations from a defensible reference</td>
+<td>Reference changes; “cheap” gets cheaper</td>
+</tr>
+<tr>
+<td>Breakout</td>
+<td>Movement beyond a prior range can start a new phase</td>
+<td>Define a prior high before the signal; test continuation and failed breaks</td>
+<td>False breaks, gaps and poor entry fills</td>
+</tr>
+<tr>
+<td>Relative value</td>
+<td>Related instruments may be mispriced relative to one another</td>
+<td>Test a hedged pair's spread and convergence</td>
+<td>Relationships break, shorting/funding costs</td>
+</tr>
+<tr>
+<td>Factor investing</td>
+<td>Shared characteristics relate to systematic differences in returns</td>
+<td>Construct value, quality, size or momentum portfolios</td>
+<td>Uncompensated risk, factor decay, implementation costs</td>
+</tr>
+<tr>
+<td>Carry</td>
+<td>Holding an exposure may earn favourable yield or roll/funding differences</td>
+<td>Compare expected carry across futures or currencies</td>
+<td>Price moves, adverse roll, funding, leverage</td>
+</tr>
+<tr>
+<td>Volatility</td>
+<td>Market-priced future variability may differ from realised or relative variability</td>
+<td>Compare option-implied volatility with a volatility forecast</td>
+<td>Tail losses, hedging costs, model errors</td>
+</tr>
+<tr>
+<td>Market making</td>
+<td>Spread capture may compensate for supplying liquidity</td>
+<td>Simulate quote fills, inventory and adverse selection</td>
+<td>Being filled before unfavourable moves; latency</td>
+</tr>
+<tr>
+<td>Order-flow strategies</td>
+<td>Trade imbalance or liquidity changes may contain short-horizon information</td>
+<td>Test known aggressor imbalance and subsequent price response</td>
+<td>Classification errors, fast decay, competing traders</td>
+</tr>
+<tr>
+<td>Event-driven</td>
+<td>Events can cause delayed repricing or risk premia</td>
+<td>Test post-announcement returns using actual release timestamps</td>
+<td>Gaps, anticipation, news uncertainty</td>
+</tr>
+<tr>
+<td>Systematic macro</td>
+<td>Macro conditions and trends influence asset returns</td>
+<td>Compare exposures to inflation, rates, growth or cross-asset trends</td>
+<td>Data revisions, regime shifts, policy shocks</td>
+</tr>
+<tr>
+<td>Seasonality</td>
+<td>Calendar-related effects may recur</td>
+<td>Test a pre-defined month-end effect, accounting for costs</td>
+<td>Multiple testing, effect disappearance</td>
+</tr>
+</tbody>
+</table></div><p>These are families, not a definitive list. Some strategies combine them. Portfolio optimisation and risk parity are allocation methods rather than independent sources of alpha; execution algorithms seek efficient fills; machine learning and regime-switching models may help implement different strategy ideas. News and alternative data are evidence sources, not automatically strategies. Strict arbitrage seeks to lock in a price discrepancy under defined assumptions; statistical arbitrage is a risky relative-value forecast, not a guaranteed profit.</p><h3 id="four-examples-beyond-momentum">Four examples beyond momentum</h3><p><strong>A mean-reversion idea:</strong> A stock's price is 4% below a recent average. Does it tend to recover within three days? First ask whether the average is a meaningful reference and whether the stock is in a sustained decline. A high RSI or low RSI alone is not a strategy. Compare against equally weak stocks and include losses if the reference moves lower.</p><p><strong>A pairs idea:</strong> Two companies in the same industry have historically moved together. Estimate their relationship using training data only. A spread moves unusually far from its normal range. You hypothesise convergence and design a long/short position with an estimated hedge ratio. Correlation alone does not establish a stable spread; test stationarity or other appropriate stability criteria, funding, short availability, dividends and relationship breakdowns. The strategy can lose on both sides.</p><p><strong>An event idea:</strong> Earnings announcements appear to produce delayed price reactions. Use the actual time of each announcement and only the information published by then. Define how you measure the surprise relative to expectations available at the time. Compare similar events, control for market/sector returns, and simulate the earliest realistically executable entry. After-hours releases cannot be traded at the previous close.</p><p><strong>A volatility idea:</strong> Options imply a certain future variability of the underlying. You hypothesise implied volatility is higher than future realised volatility. A short-volatility position might benefit from that gap, but it is exposed to large moves, nonlinear payoffs, margin requirements and hedging costs. Study payoff and risk first; no simple implied-versus-realised comparison establishes a safe trade.</p><h3 id="a-small-cross-market-exercise">A small cross-market exercise</h3><p>Imagine two shares with a historically estimated relationship <code>A ≈ 2 × B</code>. Today A trades at ₹210 and B at ₹100. The illustrative spread is ₹10. If A later falls to ₹204 while B rises to ₹102, the spread becomes zero. A hypothetical short of one A share and long of two B shares would gain ₹6 + ₹4 = ₹10 before all costs, funding and borrowing constraints. If instead A rises to ₹230 while B falls to ₹95, the same position loses ₹20 + ₹10 = ₹30. This is the arithmetic of a relative-value position, not evidence that the spread will converge. Estimate the relationship using earlier data, test stability and check whether both legs can actually be traded.</p><p>Or consider a hypothetical call option with strike ₹100 purchased for ₹5 per unit. At expiry, if the underlying is ₹112, the gross payoff is ₹12 and the net payoff after premium is ₹7 before other costs. At ₹96, it expires with zero payoff and loses the ₹5 premium. The payoff is nonlinear, unlike owning the stock. This is why an option strategy requires different modelling and risk analysis even if its underlying trading view is the same. These are educational payoff examples, not recommendations to trade derivatives.</p><h3 id="time-series-versus-cross-sectional-momentum">Time-series versus cross-sectional momentum</h3><p>Time-series momentum looks at an instrument relative to its own history. Cross-sectional momentum compares its performance with other instruments at a common date. A stock can be up 4% and still rank poorly if peers are up 10%. It can rank first in a falling market even with a negative return. See the distinction in <a href="https://www.aqr.com/insights/research/journal-article/time-series-momentum" rel="noopener noreferrer" target="_blank">Moskowitz, Ooi and Pedersen, Time Series Momentum</a>. Their research is not validation of my short-horizon equity setup.</p><h3 id="compose-a-strategy-rather-than-copy-one">Compose a strategy rather than copy one</h3><p>Choose a market, an underlying hypothesis, information sources, decision time, holding horizon, how to enter, how to exit, how to allocate capital and how to handle risk. A possible idea is to investigate whether an earlier price surge followed by a low-participation correction and a persistent recovery has different forward returns from a simple price-surge baseline. Another person might use a cross-sectional ranking, a completely different horizon or a different set of measurements.</p><p>Changing parameters alone does not create a genuinely different hypothesis. If you try 100 moving-average lengths to find the best historical number, you have performed a parameter search, not discovered 100 independent edges. Keep the ideas intelligible and log every test. The freedom to create requires a discipline to reject.</p><section aria-label="Strategy composer" class="lab" id="strategy-composer"><div class="eyebrow">Interactive exercise · no trade recommendations</div><h3 id="compose-a-research-idea">Compose a research idea</h3><p>Choose the building blocks, then state how you would test the idea. Some combinations are impractical. Creativity creates a hypothesis, not evidence.</p><div class="inputs compose-inputs"></div><div aria-live="polite" class="lab-result" id="compose-result"></div><p class="small">Before testing: define the actual entry, exit, fill assumptions, risk budget, benchmark and rejection criteria. A random combination is not a strategy.</p></section><h3 id="worked-example-when-fundamental-information-meets-price-and-volume">Worked example: when fundamental information meets price and volume</h3><p>Let us explore a different idea from short-term price momentum alone. Imagine a company announces quarterly earnings that are higher than analysts had expected. Its price rises and trading volume increases. Is the subsequent movement different when participation is unusually high?</p><p>A fundamental analyst might investigate what changed in the business. A technical trader might examine the price and volume response. A Quant can connect both into a measurable research question. None of the approaches needs to exclude the others.</p><p><strong>Hypothesis:</strong> Among companies with a positive earnings surprise, those with unusually high relative trading volume during the first completed reaction session may have different subsequent returns from companies without that volume condition.</p><p>Define the terms before looking at the results:</p><ul>
+<li>An earnings surprise is actual reported earnings minus the last available consensus estimate before the announcement. Use comparable earnings definitions and record the publication times. If no reliable estimate exists, do not silently substitute zero or use a revised estimate.</li>
+<li>Define the first completed reaction session as the first full regular session whose opening occurs after the results become public. A release during the session therefore belongs to the next full session in this specific study. This deliberately trades off speed for a consistent timing definition.</li>
+<li>Compare that session's volume with the median of the 20 completed sessions preceding the release. A relative-volume threshold of 2 is an illustrative research choice, not a trading rule. Adjust consistently for corporate actions or exclude unresolved cases.</li>
+<li>Measure the return from the next session's opening price to the close of the fifth session after the reaction session. This avoids assuming that we bought at a close which was itself needed to compute the signal. Opening fills still require realistic assumptions in a portfolio simulation.</li>
+</ul><p>Here is an invented set of observations for learning, not market results. Every row is a separate eligible earnings event, and every event has a positive surprise. A target hit means a terminal return of at least 3%.</p><div aria-label="Scrollable reference table" class="table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Relative volume group</th>
+<th class="numeric" style="text-align:right">Events</th>
+<th class="numeric" style="text-align:right">Terminal return ≥3%</th>
+<th class="numeric" style="text-align:right">Hit rate</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>At least 2×</td>
+<td class="numeric" style="text-align:right">120</td>
+<td class="numeric" style="text-align:right">48</td>
+<td class="numeric" style="text-align:right">40%</td>
+</tr>
+<tr>
+<td>Below 2×</td>
+<td class="numeric" style="text-align:right">180</td>
+<td class="numeric" style="text-align:right">54</td>
+<td class="numeric" style="text-align:right">30%</td>
+</tr>
+</tbody>
+</table></div><p>The raw difference is 10 percentage points. That is an observation, not evidence that volume caused the difference. The size of the earnings surprise, company size, sector, liquidity and the market environment may matter. Several companies may report on the same day, so observations may be dependent. Compare like with like, include negative returns and costs, and test on a later period without changing the threshold to fit the result.</p><p>There are several possible explanations. Perhaps new information takes time to be absorbed. Perhaps the unusually high volume reflects an immediate repricing and there is little left afterwards. Perhaps the apparent relationship disappears once we account for the size of the surprise. These are competing hypotheses, not conclusions.</p><p><strong>Try it:</strong> Write down what evidence would make you reject the idea. For example, what if the high-volume group has a higher hit rate but significantly worse losses? What if a simpler earnings-surprise ranking works just as well? What if the relationship disappears on an unseen period? Use the research procedure in <a href="06-science-of-research.html#6-the-science-of-research-from-an-idea-to-evidence">Chapter 6</a> before considering an actual trading strategy. The data needed for a real experiment are point-in-time earnings expectations, releases, prices, volumes and a historical eligible universe; the synthetic price-only lab does not contain them.</p><p>The useful part of this example is not the number 40%. It is learning to combine evidence from different disciplines into a question we can test.</p><h3 id="a-signal-is-not-a-strategy">A signal is not a strategy</h3><p>A signal says something about an opportunity. A full strategy defines a tradable universe, data availability, exact decision and execution times, selection or ranking, entry conditions and order type, position size, portfolio constraints, exits, costs, risk limits, handling of missing data and monitoring. It must say what to do when there is no opportunity. An otherwise attractive signal can be unprofitable because of transaction costs or impractical fills.</p><p><strong>Try it:</strong> Write a one-page strategy specification for one idea other than momentum. State a mechanism you think could explain it, an alternative explanation and an observation that would make you reject the idea. No money is needed for this exercise.</p><div class="chapter-nav"><a href="04-connecting-indicators.html"><span>Previous chapter</span><strong>Connecting the indicators</strong></a><a href="06-science-of-research.html"><span>Next chapter</span><strong>The science of research →</strong></a></div><div class="footer"><a class="toplink" href="#main">Back to top ↑</a> · <a download="learning-quant.md" href="../assets/downloads/learning-quant.md">Read Markdown source</a> · <a download="README.md" href="../assets/downloads/README.md">Learning lab</a></div></div></main></div><aside class="on-page" id="on-page" aria-label="In this chapter"></aside></body></html>

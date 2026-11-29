@@ -1,0 +1,133 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Connecting the indicators | Learning Quant at the age of 50"><title>Connecting the indicators | Learning Quant at the age of 50</title><link rel="stylesheet" href="../assets/css/site.css"><script defer src="../assets/js/labs.js"></script><script defer src="../assets/js/site.js"></script><noscript><style>.sidebar input,.sidebar .filter-label,.search-results,.read-toggle,.mobile-menu{display:none!important}@media(max-width:760px){.sidebar{display:block;position:static;width:100%;max-height:none;box-shadow:none;border:0;border-bottom:1px solid var(--line)}.page{padding-top:30px}}</style></noscript></head><body data-page="chapters/04-connecting-indicators.html"><a class="skip" href="#main">Skip to content</a><div class="mobile-menu"><strong>Learning Quant</strong><button aria-controls="sidebar" aria-expanded="false" id="menu">Contents</button></div><div aria-hidden="true" class="progress" id="progress"></div><aside class="sidebar" id="sidebar"><div class="brand">Learning Quant<small class="brand-age">At the age of 50</small><small class="brand-byline">A living resource by <a href="https://prodllmsignals.substack.com/about" rel="noopener noreferrer" target="_blank">Prakash Jothiramalingam</a></small></div><label class="filter-label" for="search">Find a concept</label><input id="search" placeholder="e.g. order flow, VWAP" type="search"/><div aria-live="polite" class="search-results" id="search-results"></div><nav aria-label="Chapters"><div class="navgroup"><h3>Introduction</h3><a class="intro-nav" href="../index.html" data-page="index.html"><span>Why this?</span></a></div><div class="navgroup"><h3>Foundations</h3><a class="" href="01-what-is-quant.html" data-page="chapters/01-what-is-quant.html"><span class="navnum">01</span><span>The world of Quant</span></a><a class="" href="02-foundations.html" data-page="chapters/02-foundations.html"><span class="navnum">02</span><span>Mathematics and finance</span></a><a class="" href="03-how-markets-work.html" data-page="chapters/03-how-markets-work.html"><span class="navnum">03</span><span>How markets work</span></a></div><div class="navgroup"><h3>Thinking and research</h3><a class="active" href="04-connecting-indicators.html" data-page="chapters/04-connecting-indicators.html" aria-current="page"><span class="navnum">04</span><span>Connecting the indicators</span></a><a class="" href="05-creating-strategies.html" data-page="chapters/05-creating-strategies.html"><span class="navnum">05</span><span>Creating strategies</span></a><a class="" href="06-science-of-research.html" data-page="chapters/06-science-of-research.html"><span class="navnum">06</span><span>The science of research</span></a><a class="" href="07-testing-and-evaluations.html" data-page="chapters/07-testing-and-evaluations.html"><span class="navnum">07</span><span>Testing and evaluations</span></a></div><div class="navgroup"><h3>Tools and technology</h3><a class="" href="08-technology-and-tools.html" data-page="chapters/08-technology-and-tools.html"><span class="navnum">08</span><span>Platforms and libraries</span></a><a class="" href="09-observability.html" data-page="chapters/09-observability.html"><span class="navnum">09</span><span>Observability</span></a><a class="" href="10-ai-machine-learning-llms.html" data-page="chapters/10-ai-machine-learning-llms.html"><span class="navnum">10</span><span>AI, ML and LLMs</span></a></div><div class="navgroup"><h3>Trading</h3><a class="" href="11-risk.html" data-page="chapters/11-risk.html"><span class="navnum">11</span><span>Understanding risk</span></a><a class="" href="12-research-to-trading.html" data-page="chapters/12-research-to-trading.html"><span class="navnum">12</span><span>From research to trading</span></a><a class="" href="13-human-side.html" data-page="chapters/13-human-side.html"><span class="navnum">13</span><span>The human side</span></a></div><div class="navgroup"><h3>Continue learning</h3><a class="" href="14-learning-paths.html" data-page="chapters/14-learning-paths.html"><span class="navnum">14</span><span>Learning paths</span></a><a class="" href="15-books-and-resources.html" data-page="chapters/15-books-and-resources.html"><span class="navnum">15</span><span>Books and resources</span></a><a class="" href="16-my-learning-journey.html" data-page="chapters/16-my-learning-journey.html"><span class="navnum">16</span><span>My journey</span></a><a class="" href="17-glossary.html" data-page="chapters/17-glossary.html"><span class="navnum">17</span><span>Glossary</span></a></div></nav></aside><div class="page"><main class="article" id="main"><div class="mast"><strong>Learning resource</strong><button aria-pressed="false" class="read-toggle" id="read-toggle">Reading mode</button></div><div id="chapter-content"><h2 class="chapter-heading" data-chapter="Chapter 04" id="4-from-individual-indicators-to-understanding-market-behaviour"><span class="chapter-prefix">4. </span>From individual indicators to understanding market behaviour</h2><p>This is the bridge between knowing the terminology and learning to trade. It is also the area in which I have changed my thinking the most.</p><figure><img alt="Music, trading evidence, practice and iteration" decoding="async" height="941" loading="lazy" src="../assets/images/music-and-trading.png" width="1672"/><figcaption><span class="fig-number">Figure 5.</span>Music, trading evidence, practice and iteration</figcaption></figure><p>Think about music. Sa, Re, Ga, Ma, Pa, Dha, Ni. Seven basic notes, with variations in pitch, rhythm and expression. Generations of musicians have created millions of compositions. Knowing the notes does not make us musicians. Knowing which notes to combine, how long to hold them, in what order, and when to pause requires practice, observation and experience.</p><p>Trading feels similar. We have hundreds of indicators, models and libraries. We can implement all of them. The difficult part is understanding which pieces of information belong together, what they tell us at a particular moment, and how to interpret contradictions. One measurement can be meaningful in one situation and unhelpful in another. More measurements do not automatically produce more information. And the analogy has a limit: music can be judged by taste; a trading idea also needs evidence of economic usefulness.</p><h3 id="five-questions-to-ask-about-any-indicator">Five questions to ask about any indicator</h3><ol>
+<li>What precisely is measured, using which data, units and timeframe?</li>
+<li>What is not measured or cannot be inferred from it?</li>
+<li>What is the context in which it might be relevant?</li>
+<li>What other evidence adds information, contradicts it or duplicates it?</li>
+<li>How could I test whether the measurement adds useful information beyond what I already know?</li>
+</ol><div aria-label="Scrollable reference table" class="table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Measurement</th>
+<th>What it measures</th>
+<th>What it does not establish</th>
+<th>Evidence to connect</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Simple/EMA moving average</td>
+<td>Smoothed historical price; EMA weights recent observations more</td>
+<td>Direction of the next trade; support is not guaranteed</td>
+<td>Slope, distance from average, price path, broader trend</td>
+</tr>
+<tr>
+<td>RSI</td>
+<td>Relative magnitude of recent gains and losses, bounded 0–100</td>
+<td>That a high reading must reverse or low reading must recover</td>
+<td>Trend regime, prior advance, failure to make progress</td>
+</tr>
+<tr>
+<td>MACD</td>
+<td>Difference of fast and slow EMAs, often with a signal EMA</td>
+<td>Independent confirmation of several other moving-average indicators</td>
+<td>Price structure, momentum changes, signal timing</td>
+</tr>
+<tr>
+<td>VWAP</td>
+<td>Volume-weighted average transaction price within a defined period</td>
+<td>Identity, intent or remaining demand of buyers</td>
+<td>Price relative to VWAP, slope, persistence, turnover</td>
+</tr>
+<tr>
+<td>Anchored VWAP</td>
+<td>VWAP from a selected historical event or time</td>
+<td>A guaranteed support/resistance level</td>
+<td>Why the anchor was chosen, recognition time, retests</td>
+</tr>
+<tr>
+<td>ATR</td>
+<td>Smoothed true range; typical price movement magnitude</td>
+<td>Direction of movement or a probability of reaching a target</td>
+<td>ATR as % of price, target distance, changes in volatility</td>
+</tr>
+<tr>
+<td>ADX and directional indicators</td>
+<td>Trend strength and directional movement components</td>
+<td>ADX by itself does not indicate bullish direction</td>
+<td>+DI/−DI, price structure, trend age</td>
+</tr>
+<tr>
+<td>Relative volume</td>
+<td>Current volume relative to defined historical comparison</td>
+<td>Buying versus selling aggressor or guaranteed continuation</td>
+<td>Matched clock, price response, turnover, available float</td>
+</tr>
+<tr>
+<td>Relative strength</td>
+<td>Performance relative to a benchmark or peers</td>
+<td>Whether a strong stock will continue to outperform</td>
+<td>Sector, market regime, holding period</td>
+</tr>
+<tr>
+<td>Delivery % / free float</td>
+<td>Delivered share ratio / estimated publicly tradable shares under a definition</td>
+<td>Identity of participants, or actual supply at a price</td>
+<td>Absolute delivered quantity, float accuracy, turnover, price path</td>
+</tr>
+</tbody>
+</table></div><p>For VWAP the trade-level formula is sum(price × traded quantity) divided by sum(traded quantity) from the anchor. A common OHLCV approximation uses the typical price <code>(high + low + close)/3</code> multiplied by bar volume; it is an approximation, not the exact transaction VWAP. True range is the maximum of high−low, |high−previous close| and |low−previous close|; ATR smooths it, often using Wilder's method. For an EMA, the usual smoothing coefficient is 2/(period+1), with a specified initial value. These implementation details matter for reproducibility.</p><h3 id="same-return-different-journey">Same return, different journey</h3><figure><img alt="Three hypothetical price paths with identical start and end prices" decoding="async" height="340" loading="lazy" src="../assets/images/three-price-paths.svg" width="1000"/><figcaption><span class="fig-number">Figure 6.</span>Three hypothetical price paths with identical start and end prices</figcaption></figure><p>Three hypothetical stocks start at ₹100 and end at ₹110. The first advances gradually with shallow corrections. The second rises rapidly to ₹118 before falling back. The third rises, falls below an earlier level, then recovers. Each has the same total return. They need not have the same volatility, recent momentum or amount of selling damage. If we show only the five-day return we lose that information.</p><p>This raises several research questions. Did participation grow during the advances or during the declines? Did selling undo most of the earlier progress? Did the recovery hold beyond an earlier resistance level or immediately fail? Was the stock holding above an intraday VWAP at decision time? Was the move large relative to normal volatility? What was happening in its sector?</p><p>The point is not that the steady stock is necessarily better. A sharp recovery can continue, a steady rise can reverse, and the same pattern can behave differently in different environments. A description is an observation; the interpretation of underlying demand or supply is an inference; the forecast is a separate hypothesis. Keep them separate.</p><h3 id="a-way-to-read-price-and-volume-in-sequence">A way to read price and volume in sequence</h3><p>Start before the latest signal. Identify the earlier advance or decline. Note the size and duration of corrections, the trading activity during those corrections, the price levels regained or lost, and whether the recovery persisted. Compare participation during the advance and pullback at a comparable time. Now look at the current state. A high-volume push that travels far and holds near its high differs from a high-volume push that travels little and gives back its gains.</p><p>A high-volume bar with a narrow range could reflect opposing liquidity, two-sided trading, a news event or other causes. A wide-range bar on low volume could reflect thin liquidity, not necessarily conviction. OHLCV lets us investigate the effort versus the result of trading activity; it doesn't tell us the identities or precise intentions of participants. Accumulation and distribution are possible interpretations, not facts that can be read directly from the chart.</p><h3 id="worked-example-combining-evidence-instead-of-counting-signals">Worked example: combining evidence instead of counting signals</h3><p>Suppose a research screen identifies two stocks at the same point in time. Both have risen from ₹100 to ₹110 over five completed sessions. The table is hypothetical and constructed for this exercise; it does not represent actual trading data.</p><div aria-label="Scrollable reference table" class="table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Observation (same cutoff)</th>
+<th style="text-align:right">Stock A</th>
+<th style="text-align:right">Stock B</th>
+<th>What it adds</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Five-session closing return</td>
+<td style="text-align:right">+10%</td>
+<td style="text-align:right">+10%</td>
+<td>Same headline result</td>
+</tr>
+<tr>
+<td>Previous session close</td>
+<td style="text-align:right">₹108</td>
+<td style="text-align:right">₹115</td>
+<td>Different recent path</td>
+</tr>
+<tr>
+<td>Current open / high / low / close</td>
+<td style="text-align:right">108 / 111 / 107 / 110</td>
+<td style="text-align:right">115 / 118 / 109 / 110</td>
+<td>Range, progress and retention</td>
+</tr>
+<tr>
+<td>Prior 20-session average daily volume</td>
+<td style="text-align:right">500,000</td>
+<td style="text-align:right">500,000</td>
+<td>Common participation baseline</td>
+</tr>
+<tr>
+<td>Current completed-session volume</td>
+<td style="text-align:right">750,000</td>
+<td style="text-align:right">1,000,000</td>
+<td>1.5× versus 2× usual activity</td>
+</tr>
+<tr>
+<td>Earlier 14-session ATR</td>
+<td style="text-align:right">₹3</td>
+<td style="text-align:right">₹3</td>
+<td>Current move versus typical range</td>
+</tr>
+<tr>
+<td>Current session VWAP (from trades)</td>
+<td style="text-align:right">₹108.90</td>
+<td style="text-align:right">₹113.80</td>
+<td>Relative location within the session</td>
+</tr>
+</tbody>
+</table></div><p>Stock A has a daily close-to-close return of +1.85%, a close 75% of the way up its range <code>(110−107)/(111−107)</code>, and a close 1.01% above VWAP. Stock B has a daily return of −4.35%, a close only 11.1% of the way up its range, and a close 3.34% below VWAP. Their true ranges for this session are ₹4 and ₹9, or approximately 1.33 and 3 times the earlier ATR respectively. B traded more shares but moved down and retained little of its intraday high.</p><p>Now connect the evidence. Both have the same earlier momentum; B shows materially more recent selling damage, activity and volatility, and ends below the session VWAP. A retained more of its day's advance. It would be wrong to say that B has stronger demand just because its volume ratio is larger. It would also be wrong to assert that A will outperform tomorrow. B could recover rapidly. We need a historical comparison and feasible entry to test that hypothesis.</p><p>A 3% target from ₹110 is ₹3.30, exactly 1.1 times the earlier ATR in both cases. ATR does not tell us the probability of reaching that target. It does help us describe its size relative to a previous measure of typical movement. If the analysis were done before the close, we would replace every completed-session metric with information actually available at the cutoff, not reuse the table.</p><p>This is what I mean by composing the music: the return gives context, the daily path tells us how that return was achieved, volume measures participation, VWAP adds price location, and ATR adds the scale of the move. They answer different questions. The sequence and relationships matter more than a count of bullish indicators. Practice is learning to notice those relationships; research is checking whether noticing them leads to better decisions.</p><h3 id="complementary-redundant-and-contradictory-evidence">Complementary, redundant and contradictory evidence</h3><p>If the same closing-price history produces an EMA crossover, positive MACD and a rising moving average, three bullish labels may be three expressions of a similar trend. That is not three independent votes. An increase in turnover, a controlled pullback and a recovery that persists above an earlier level may add different kinds of evidence. But they can still be correlated. Research whether one adds value after accounting for the others.</p><p>Consider an apparent contradiction: price makes a fresh high but closes far below it, with unusually high volume. The high suggests an advance occurred; the giveback suggests that advance was not fully retained. Don't force these into one bullish or bearish score. Record both observations, what is unknown and what would resolve the contradiction. The next session's movement cannot be used to justify the earlier decision retrospectively.</p><h3 id="timeframes-and-decision-time">Timeframes and decision time</h3><p>A five-minute breakout can occur inside a weekly decline. A daily momentum signal can coexist with weakness in the last 30 minutes. Define the role of each timeframe: for example, longer history for context, recent sessions for the setup, and shorter intervals for entry. This is a possible design, not a universal trading rule. Keep each indicator's lookback in its actual units and ensure all bars have completed by the decision cutoff. Do not anchor an AVWAP to a swing low identified only by later bars without delaying recognition to when those bars were available.</p><blockquote>
+<p><strong>From my experience:</strong> I had built the ability to calculate indicators for thousands of stocks. I could also get an LLM to describe the indicators. But I was not yet able to connect price and volume behaviour into an understanding of the stock's journey. Reading the books in the learning library and reviewing contrasting historical cases changed the questions I asked. The next step is to establish whether that richer understanding improves decisions, not just explanations.</p>
+</blockquote><p><strong>Practice:</strong> Take two historical charts without the subsequent five sessions visible. Write a timeline of observations, interpretations, contradictions and missing evidence. Freeze your notes. Reveal the outcomes only afterwards. Repeat with failed setups and quiet stocks, not just successful ones. Over time, compare the quality and consistency of your reading. Do not turn a few good examples into trading rules.</p><div class="chapter-nav"><a href="03-how-markets-work.html"><span>Previous chapter</span><strong>How markets work</strong></a><a href="05-creating-strategies.html"><span>Next chapter</span><strong>Creating strategies →</strong></a></div><div class="footer"><a class="toplink" href="#main">Back to top ↑</a> · <a download="learning-quant.md" href="../assets/downloads/learning-quant.md">Read Markdown source</a> · <a download="README.md" href="../assets/downloads/README.md">Learning lab</a></div></div></main></div><aside class="on-page" id="on-page" aria-label="In this chapter"></aside></body></html>

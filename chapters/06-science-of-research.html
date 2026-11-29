@@ -1,0 +1,136 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="The science of research | Learning Quant at the age of 50"><title>The science of research | Learning Quant at the age of 50</title><link rel="stylesheet" href="../assets/css/site.css"><script defer src="../assets/js/labs.js"></script><script defer src="../assets/js/site.js"></script><noscript><style>.sidebar input,.sidebar .filter-label,.search-results,.read-toggle,.mobile-menu{display:none!important}@media(max-width:760px){.sidebar{display:block;position:static;width:100%;max-height:none;box-shadow:none;border:0;border-bottom:1px solid var(--line)}.page{padding-top:30px}}</style></noscript></head><body data-page="chapters/06-science-of-research.html"><a class="skip" href="#main">Skip to content</a><div class="mobile-menu"><strong>Learning Quant</strong><button aria-controls="sidebar" aria-expanded="false" id="menu">Contents</button></div><div aria-hidden="true" class="progress" id="progress"></div><aside class="sidebar" id="sidebar"><div class="brand">Learning Quant<small class="brand-age">At the age of 50</small><small class="brand-byline">A living resource by <a href="https://prodllmsignals.substack.com/about" rel="noopener noreferrer" target="_blank">Prakash Jothiramalingam</a></small></div><label class="filter-label" for="search">Find a concept</label><input id="search" placeholder="e.g. order flow, VWAP" type="search"/><div aria-live="polite" class="search-results" id="search-results"></div><nav aria-label="Chapters"><div class="navgroup"><h3>Introduction</h3><a class="intro-nav" href="../index.html" data-page="index.html"><span>Why this?</span></a></div><div class="navgroup"><h3>Foundations</h3><a class="" href="01-what-is-quant.html" data-page="chapters/01-what-is-quant.html"><span class="navnum">01</span><span>The world of Quant</span></a><a class="" href="02-foundations.html" data-page="chapters/02-foundations.html"><span class="navnum">02</span><span>Mathematics and finance</span></a><a class="" href="03-how-markets-work.html" data-page="chapters/03-how-markets-work.html"><span class="navnum">03</span><span>How markets work</span></a></div><div class="navgroup"><h3>Thinking and research</h3><a class="" href="04-connecting-indicators.html" data-page="chapters/04-connecting-indicators.html"><span class="navnum">04</span><span>Connecting the indicators</span></a><a class="" href="05-creating-strategies.html" data-page="chapters/05-creating-strategies.html"><span class="navnum">05</span><span>Creating strategies</span></a><a class="active" href="06-science-of-research.html" data-page="chapters/06-science-of-research.html" aria-current="page"><span class="navnum">06</span><span>The science of research</span></a><a class="" href="07-testing-and-evaluations.html" data-page="chapters/07-testing-and-evaluations.html"><span class="navnum">07</span><span>Testing and evaluations</span></a></div><div class="navgroup"><h3>Tools and technology</h3><a class="" href="08-technology-and-tools.html" data-page="chapters/08-technology-and-tools.html"><span class="navnum">08</span><span>Platforms and libraries</span></a><a class="" href="09-observability.html" data-page="chapters/09-observability.html"><span class="navnum">09</span><span>Observability</span></a><a class="" href="10-ai-machine-learning-llms.html" data-page="chapters/10-ai-machine-learning-llms.html"><span class="navnum">10</span><span>AI, ML and LLMs</span></a></div><div class="navgroup"><h3>Trading</h3><a class="" href="11-risk.html" data-page="chapters/11-risk.html"><span class="navnum">11</span><span>Understanding risk</span></a><a class="" href="12-research-to-trading.html" data-page="chapters/12-research-to-trading.html"><span class="navnum">12</span><span>From research to trading</span></a><a class="" href="13-human-side.html" data-page="chapters/13-human-side.html"><span class="navnum">13</span><span>The human side</span></a></div><div class="navgroup"><h3>Continue learning</h3><a class="" href="14-learning-paths.html" data-page="chapters/14-learning-paths.html"><span class="navnum">14</span><span>Learning paths</span></a><a class="" href="15-books-and-resources.html" data-page="chapters/15-books-and-resources.html"><span class="navnum">15</span><span>Books and resources</span></a><a class="" href="16-my-learning-journey.html" data-page="chapters/16-my-learning-journey.html"><span class="navnum">16</span><span>My journey</span></a><a class="" href="17-glossary.html" data-page="chapters/17-glossary.html"><span class="navnum">17</span><span>Glossary</span></a></div></nav></aside><div class="page"><main class="article" id="main"><div class="mast"><strong>Learning resource</strong><button aria-pressed="false" class="read-toggle" id="read-toggle">Reading mode</button></div><div id="chapter-content"><h2 class="chapter-heading" data-chapter="Chapter 06" id="6-the-science-of-research-from-an-idea-to-evidence"><span class="chapter-prefix">6. </span>The science of research: from an idea to evidence</h2><p>A Quant can find thousands of patterns. The problem is knowing which are worth acting on. Research is the process of turning a question into measurable evidence and trying to prove ourselves wrong before the market does it for us.</p><h3 id="why-backtest-when-past-performance-does-not-guarantee-future-performance">Why backtest when past performance does not guarantee future performance?</h3><p>This used to sound like a contradiction to me. If markets change, why spend so much time testing the past? The answer is that a backtest is not a promise about the future. It is a controlled attempt to find out what a particular decision process would have done under historical conditions, given the information and trading constraints at the time.</p><p>Suppose a trader believes a stock rising 5% on unusually high volume is likely to rise further. Without a test, we have an idea. A backtest may tell us that the idea occurred only rarely, that it performed poorly after costs, that losses were much larger than expected, or that most of the apparent gains came from one exceptional market period. Even if it makes money in the simulation, that is only a reason to investigate further.</p><div aria-label="Scrollable reference table" class="table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Question</th>
+<th>What historical testing can tell us</th>
+<th>What it cannot tell us</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Does the idea work at all?</td>
+<td>Its simulated historical outcomes relative to a comparator</td>
+<td>Whether the relationship will persist</td>
+</tr>
+<tr>
+<td>What if I am wrong?</td>
+<td>Observed losses, drawdowns and failure patterns</td>
+<td>The maximum possible future loss</td>
+</tr>
+<tr>
+<td>Does timing matter?</td>
+<td>Sensitivity to alternative feasible entry and exit assumptions</td>
+<td>The price of the next actual fill</td>
+</tr>
+<tr>
+<td>Is the idea robust?</td>
+<td>Performance in different historical periods and under reasonable changes</td>
+<td>Behaviour in conditions never observed</td>
+</tr>
+<tr>
+<td>Can it be traded?</td>
+<td>Simulated turnover, cash constraints and costs</td>
+<td>Actual liquidity, slippage and operational reliability in the future</td>
+</tr>
+</tbody>
+</table></div><p>Think of a backtest as a way of eliminating bad ideas and learning about the remaining ones. A negative test is not conclusive proof that a broad idea can never work; it challenges the specific implementation and assumptions we tested. A positive test doesn't prove causation or profitability. If a strategy fails on unseen data or under realistic costs, that is a reason to pause, not to keep changing the rules until it looks good.</p><p>A useful sequence is historical exploration, independent validation, forward observation, paper trading where suitable, and only then consideration of carefully controlled live trading. Each step asks a different question. There is no compulsory trade count or number of profitable months that guarantees readiness. A longer history can provide useful variety but may mix incompatible market structures and rules. Relevance and data quality matter as well as length.</p><p>The alternative to backtesting is not certainty about the future. It is making a decision with less evidence. This is why I value backtesting even though I know its limitations.</p><h3 id="define-the-question-before-testing-it">Define the question before testing it</h3><p>Let us return to the stock that rose 5%. A useful first experiment might be: among liquid stocks that have risen more than 5% at the close, how frequently is the closing price five sessions later at least 3% above the next session's opening price? Is that frequency higher than a comparable set of stocks that did not satisfy the condition?</p><p>Notice the details. A signal computed from today's final close should not be assumed to execute at that same close without a feasible, explicitly modelled order mechanism. If the final close is used, a next-session entry is a cleaner starting assumption. The outcome is a <strong>terminal return</strong>, not whether the price happened to touch the target at any point. A first-touch target is a different question and requires a fill model. A stop that is hit before the target changes the trade result. Define the universe, dates, entry, outcome, holding period, and costs before seeing the results. A different definition can legitimately produce a different answer.</p><h3 id="start-with-a-baseline-and-count-the-cases">Start with a baseline and count the cases</h3><p>The following counts are invented to illustrate research, not results from the stock market. Each additional condition is applied to the preceding group.</p><div aria-label="Scrollable reference table" class="table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Condition</th>
+<th class="numeric" style="text-align:right">Observations</th>
+<th class="numeric" style="text-align:right">Target reached at the chosen horizon</th>
+<th class="numeric" style="text-align:right">Rate</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Comparable universe</td>
+<td class="numeric" style="text-align:right">10,000</td>
+<td class="numeric" style="text-align:right">2,500</td>
+<td class="numeric" style="text-align:right">25%</td>
+</tr>
+<tr>
+<td>Daily gain greater than 5%</td>
+<td class="numeric" style="text-align:right">1,000</td>
+<td class="numeric" style="text-align:right">400</td>
+<td class="numeric" style="text-align:right">40%</td>
+</tr>
+<tr>
+<td>Also high relative volume</td>
+<td class="numeric" style="text-align:right">400</td>
+<td class="numeric" style="text-align:right">192</td>
+<td class="numeric" style="text-align:right">48%</td>
+</tr>
+<tr>
+<td>Also strong closing location</td>
+<td class="numeric" style="text-align:right">220</td>
+<td class="numeric" style="text-align:right">121</td>
+<td class="numeric" style="text-align:right">55%</td>
+</tr>
+<tr>
+<td>Also another condition</td>
+<td class="numeric" style="text-align:right">12</td>
+<td class="numeric" style="text-align:right">8</td>
+<td class="numeric" style="text-align:right">66.7%</td>
+</tr>
+</tbody>
+</table></div><p>The first comparison gives a raw difference of 15 percentage points (40% minus 25%), or a relative lift of 1.6 times. It is not automatically a causal effect, and the baseline includes the signal cohort. A more useful test compares matched eligible stock-sessions, with and without the condition, accounting for dates, liquidity, sectors and other relevant exposures. That design has its own assumptions.</p><p>Eight successes in twelve cases looks impressive but gives considerable uncertainty. For independent Bernoulli observations, a 95% Wilson interval for 8/12 is approximately 39% to 86%; for 121/220, it is approximately 48% to 61%. Financial observations often share dates, instruments or overlapping outcome windows, violating independence. These intervals illustrate sampling uncertainty, not valid confidence intervals for real stock panels without a dependence-aware method. Block bootstrap or clustered inference may be appropriate; choose the method to fit the research design.</p><section class="lab" id="rate-lab"><div class="eyebrow">Interactive exercise · hypothetical counts</div><h3 id="is-a-high-hit-rate-convincing">Is a high hit rate convincing?</h3><div class="inputs"><label>Signal cases<input id="n1" max="1000000" min="1" step="1" type="number" value="12"/></label><label>Signal hits<input id="k1" min="0" step="1" type="number" value="8"/></label><label>Comparator cases<input id="n0" max="1000000" min="1" step="1" type="number" value="220"/></label><label>Comparator hits<input id="k0" min="0" step="1" type="number" value="121"/></label></div><div aria-live="polite" class="lab-result" id="rate-result"></div><p class="small">Wilson 95% intervals assume independent binary observations. Financial observations often share dates and outcome windows. This is a demonstration of uncertainty, not a significance test for market data.</p></section><h3 id="multiple-testing-and-overfitting">Multiple testing and overfitting</h3><p>With ten binary conditions there are 1,024 possible subsets, including the empty set. With twenty there are 1,048,576. The fact that a computer can evaluate them all doesn't mean the best result is meaningful. If a thousand people independently toss a fair coin ten times, the chance that at least one gets ten heads is about 62%. No special coin-tossing method is required.</p><p>Searching through indicators, periods, targets and thresholds creates the same problem. If we keep checking a test period and change the strategy to improve it, it is no longer a genuinely unseen test. Log all attempts, including failures. Establish a validation protocol before evaluating the strategy. Read <a href="https://scholarworks.wmich.edu/math_pubs/42/" rel="noopener noreferrer" target="_blank">The Probability of Backtest Overfitting</a> for a more formal treatment. Avoid optimising a headline win rate without considering other measures, stability and implementation constraints.</p><h3 id="data-is-part-of-the-research-not-a-preliminary-chore">Data is part of the research, not a preliminary chore</h3><div aria-label="Scrollable reference table" class="table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Problem</th>
+<th>What can go wrong</th>
+<th>How to investigate</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Survivorship bias</td>
+<td>Today's list excludes historical delistings</td>
+<td>Use dated universe membership and security identifiers</td>
+</tr>
+<tr>
+<td>Corporate actions</td>
+<td>A split looks like a sudden 50% price fall</td>
+<td>Verify adjustment factors, dates and price/volume treatment</td>
+</tr>
+<tr>
+<td>Look-ahead</td>
+<td>Final daily close is used at 3:25 PM</td>
+<td>Track observation, event and availability timestamps</td>
+</tr>
+<tr>
+<td>Missing or duplicate records</td>
+<td>An absent bar is filled as zero or counted twice</td>
+<td>Enforce key uniqueness; distinguish missing from zero</td>
+</tr>
+<tr>
+<td>Inconsistent instruments</td>
+<td>A fund or another exchange series is treated as a stock</td>
+<td>Use point-in-time security master and segment/series identity</td>
+</tr>
+<tr>
+<td>Revisions</td>
+<td>Later restated results appear available earlier</td>
+<td>Preserve publication versions or acknowledge unavailability</td>
+</tr>
+<tr>
+<td>Incomplete bars</td>
+<td>A partial five-minute candle is compared with completed ones</td>
+<td>Use exact cutoff and matched intervals</td>
+</tr>
+<tr>
+<td>Optimistic execution</td>
+<td>Every limit order is assumed filled at its quoted price</td>
+<td>Model eligibility, queues, gaps, liquidity and unfilled orders</td>
+</tr>
+</tbody>
+</table></div><p>For Indian equities, NSE's <a href="https://www.nseindia.in/all-reports" rel="noopener noreferrer" target="_blank">daily reports</a> and <a href="https://www.nseindia.in/static/resources/historical-reports-capital-market-daily-monthly-archives" rel="noopener noreferrer" target="_blank">historical archives</a> are useful starting points. A Bhavcopy is an end-of-session summary, not evidence of what was available just before the close. Verify field definitions and applicable exchange or vendor terms before collecting, sharing or using data. Don't assume a current list of instruments reconstructs history.</p><blockquote>
+<p><strong>From my experience:</strong> There have been occasions when an apparently promising experiment turned out to be a mismatch in how a metric was calculated, how a security was identified or what information was available at the decision time. This isn't wasted work. A result that cannot survive data verification should not be used to make a decision.</p>
+</blockquote><h3 id="how-to-separate-exploration-from-confirmation">How to separate exploration from confirmation</h3><figure><img alt="Chronological validation with an information boundary" decoding="async" height="310" loading="lazy" src="../assets/images/chronological-validation.svg" width="1000"/><figcaption><span class="fig-number">Figure 9.</span>Chronological validation with an information boundary</figcaption></figure><ol>
+<li>Use an initial historical period to explore and develop ideas.</li>
+<li>Evaluate alternatives on a later validation period while tuning.</li>
+<li>Freeze the features, rules, parameters, execution assumptions and evaluation measures.</li>
+<li>Test on a later untouched period; never use it repeatedly as a tuning set.</li>
+<li>Use walk-forward evaluation to see how a process would have retrained or recalibrated over time. Keep a final confirmation set separate where feasible.</li>
+<li>Check whether the model is stable across periods and relevant regimes, and compare simple benchmarks. Then consider shadow trading and controlled live testing, only with a risk plan.</li>
+</ol><p>Randomly splitting individual rows in a stock panel can put observations from the same date or overlapping future outcome windows into training and test sets. Split by time, with appropriate gaps or purging of overlapping labels. Scalers, feature selection and imputation must be fit only on available training data. A generic <a href="https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.TimeSeriesSplit.html" rel="noopener noreferrer" target="_blank">TimeSeriesSplit</a> can help with ordered data, but a multi-stock panel and overlapping labels need additional care. No validation method guarantees future profitability.</p><h3 id="backtesting-versus-an-event-study">Backtesting versus an event study</h3><p>An event study may ask how many stocks reached a threshold after an observation. A portfolio backtest must model which of those opportunities could actually be selected and traded with finite capital. If 30 stocks qualify and we can hold three, the portfolio cannot earn the average result of all 30 by assumption. It needs ranking, allocation, holding rules, order handling and a cash ledger. Overlapping trades, unavailable capital and corporate actions have to be handled.</p><p>A bar can hit both a target and a stop. If you only have daily OHLCV, you may not know which came first. Use finer data if available, report ambiguous cases, or give conservative and optimistic bounds rather than silently assuming the profitable outcome. A model that reaches a target intraday does not automatically capture that target in an actual trade.</p><h3 id="practical-lab-your-first-controlled-research-experiment">Practical lab: your first controlled research experiment</h3><p>Use the <a download="synthetic_prices.csv" href="../assets/downloads/synthetic_prices.csv">downloadable synthetic stock panel</a>, <a download="first_experiment.py" href="../assets/downloads/first_experiment.py">Python script</a> and <a download="README.md" href="../assets/downloads/README.md">step-by-step workbook</a>. No account, live market data or external library is required. The data is artificial so that you can focus on the method, not on whether a particular stock should be bought.</p><p>The exercise uses a predeclared 2.5% daily-gain threshold for this synthetic dataset, rather than the 5% conceptual example above. It calculates daily returns from completed closes, uses next-session open for a hypothetical entry, exits at the close of the fifth session including entry day, subtracts stated costs and compares a predeclared momentum group with other eligible rows. The latest training labels are removed if they reach into the test period. It reports counts, mean net return and gross target hit rate by period. The included output is deliberately not a success story: the default signal has a 28.21% gross hit rate versus 33.84% for non-signals in the synthetic holdout. That is a demonstration of how to interpret a negative result, not evidence about real stocks. It intentionally is not a portfolio simulator. You can modify the threshold in the development period, but the final period should not be repeatedly mined for a favourable result.</p><p><strong>Try it:</strong> Before running the script, predict which group will have the higher hit rate. Record your expectation. Run it, inspect the denominators, and explain whether the result supports the hypothesis. Then change the cost assumption without changing the data. Notice which metrics change. Finally, propose how to convert the event study into a portfolio simulation. A good answer need not include a profitable result.</p><p>Research results are only as useful as the tests behind them. The <a href="07-testing-and-evaluations.html#testing-and-evaluations-why-this-is-not-just-conventional-software-testing">Testing and evaluations</a> chapter explores how to test the data, code, strategy, AI and execution separately.</p><div class="chapter-nav"><a href="05-creating-strategies.html"><span>Previous chapter</span><strong>Creating strategies</strong></a><a href="07-testing-and-evaluations.html"><span>Next chapter</span><strong>Testing and evaluations →</strong></a></div><div class="footer"><a class="toplink" href="#main">Back to top ↑</a> · <a download="learning-quant.md" href="../assets/downloads/learning-quant.md">Read Markdown source</a> · <a download="README.md" href="../assets/downloads/README.md">Learning lab</a></div></div></main></div><aside class="on-page" id="on-page" aria-label="In this chapter"></aside></body></html>

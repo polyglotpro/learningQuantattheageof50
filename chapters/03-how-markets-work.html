@@ -1,0 +1,89 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="How markets work | Learning Quant at the age of 50"><title>How markets work | Learning Quant at the age of 50</title><link rel="stylesheet" href="../assets/css/site.css"><script defer src="../assets/js/labs.js"></script><script defer src="../assets/js/site.js"></script><noscript><style>.sidebar input,.sidebar .filter-label,.search-results,.read-toggle,.mobile-menu{display:none!important}@media(max-width:760px){.sidebar{display:block;position:static;width:100%;max-height:none;box-shadow:none;border:0;border-bottom:1px solid var(--line)}.page{padding-top:30px}}</style></noscript></head><body data-page="chapters/03-how-markets-work.html"><a class="skip" href="#main">Skip to content</a><div class="mobile-menu"><strong>Learning Quant</strong><button aria-controls="sidebar" aria-expanded="false" id="menu">Contents</button></div><div aria-hidden="true" class="progress" id="progress"></div><aside class="sidebar" id="sidebar"><div class="brand">Learning Quant<small class="brand-age">At the age of 50</small><small class="brand-byline">A living resource by <a href="https://prodllmsignals.substack.com/about" rel="noopener noreferrer" target="_blank">Prakash Jothiramalingam</a></small></div><label class="filter-label" for="search">Find a concept</label><input id="search" placeholder="e.g. order flow, VWAP" type="search"/><div aria-live="polite" class="search-results" id="search-results"></div><nav aria-label="Chapters"><div class="navgroup"><h3>Introduction</h3><a class="intro-nav" href="../index.html" data-page="index.html"><span>Why this?</span></a></div><div class="navgroup"><h3>Foundations</h3><a class="" href="01-what-is-quant.html" data-page="chapters/01-what-is-quant.html"><span class="navnum">01</span><span>The world of Quant</span></a><a class="" href="02-foundations.html" data-page="chapters/02-foundations.html"><span class="navnum">02</span><span>Mathematics and finance</span></a><a class="active" href="03-how-markets-work.html" data-page="chapters/03-how-markets-work.html" aria-current="page"><span class="navnum">03</span><span>How markets work</span></a></div><div class="navgroup"><h3>Thinking and research</h3><a class="" href="04-connecting-indicators.html" data-page="chapters/04-connecting-indicators.html"><span class="navnum">04</span><span>Connecting the indicators</span></a><a class="" href="05-creating-strategies.html" data-page="chapters/05-creating-strategies.html"><span class="navnum">05</span><span>Creating strategies</span></a><a class="" href="06-science-of-research.html" data-page="chapters/06-science-of-research.html"><span class="navnum">06</span><span>The science of research</span></a><a class="" href="07-testing-and-evaluations.html" data-page="chapters/07-testing-and-evaluations.html"><span class="navnum">07</span><span>Testing and evaluations</span></a></div><div class="navgroup"><h3>Tools and technology</h3><a class="" href="08-technology-and-tools.html" data-page="chapters/08-technology-and-tools.html"><span class="navnum">08</span><span>Platforms and libraries</span></a><a class="" href="09-observability.html" data-page="chapters/09-observability.html"><span class="navnum">09</span><span>Observability</span></a><a class="" href="10-ai-machine-learning-llms.html" data-page="chapters/10-ai-machine-learning-llms.html"><span class="navnum">10</span><span>AI, ML and LLMs</span></a></div><div class="navgroup"><h3>Trading</h3><a class="" href="11-risk.html" data-page="chapters/11-risk.html"><span class="navnum">11</span><span>Understanding risk</span></a><a class="" href="12-research-to-trading.html" data-page="chapters/12-research-to-trading.html"><span class="navnum">12</span><span>From research to trading</span></a><a class="" href="13-human-side.html" data-page="chapters/13-human-side.html"><span class="navnum">13</span><span>The human side</span></a></div><div class="navgroup"><h3>Continue learning</h3><a class="" href="14-learning-paths.html" data-page="chapters/14-learning-paths.html"><span class="navnum">14</span><span>Learning paths</span></a><a class="" href="15-books-and-resources.html" data-page="chapters/15-books-and-resources.html"><span class="navnum">15</span><span>Books and resources</span></a><a class="" href="16-my-learning-journey.html" data-page="chapters/16-my-learning-journey.html"><span class="navnum">16</span><span>My journey</span></a><a class="" href="17-glossary.html" data-page="chapters/17-glossary.html"><span class="navnum">17</span><span>Glossary</span></a></div></nav></aside><div class="page"><main class="article" id="main"><div class="mast"><strong>Learning resource</strong><button aria-pressed="false" class="read-toggle" id="read-toggle">Reading mode</button></div><div id="chapter-content"><h2 class="chapter-heading" data-chapter="Chapter 03" id="3-how-markets-actually-work"><span class="chapter-prefix">3. </span>How markets actually work</h2><p>Before asking what a price will do tomorrow, it helps to understand how today's price came into existence. Markets bring together participants with different objectives. A pension fund, a market maker, a hedger, a short-term trader and a company buying back shares may all transact in the same instrument for very different reasons.</p><h3 id="orders-trades-and-price-discovery">Orders, trades and price discovery</h3><p>A <strong>bid</strong> is a quoted buying price and an <strong>ask</strong> is a quoted selling price. The highest displayed bid and lowest displayed ask define the top-of-book spread. A marketable buy order interacts with available offers; a marketable sell interacts with available bids. A resting limit order may wait without executing. Market orders prioritise execution rather than guaranteeing a price. A limit order controls the worst acceptable price but does not guarantee a fill. A stop order is conditional; even a stop-market order can fill well beyond its trigger in a gap. A stop-limit order may not fill at all. Exact order behaviour depends on venue and broker.</p><figure><img alt="Illustrative order book, trade and spread" decoding="async" height="380" loading="lazy" src="../assets/images/order-book.svg" width="1000"/><figcaption><span class="fig-number">Figure 3.</span>Illustrative order book, trade and spread</figcaption></figure><p>Suppose the best bid is ₹99.90 for 300 shares, the best ask is ₹100.10 for 100 shares, and the next ask is ₹100.20 for 400. A marketable buy for 250 shares, assuming quotes remain available and no other orders intervene, buys 100 at ₹100.10 and 150 at ₹100.20. The average price is ₹100.16. It is not enough to say, “The stock was available at ₹100.10.” The spread, available quantity, order size, competing orders and changes in liquidity matter.</p><p><strong>Liquidity</strong> means the ability to transact a quantity promptly without a large adverse price effect. Daily trading volume is useful, but it cannot tell us exactly what can be bought at a particular instant. Displayed depth can change rapidly; hidden liquidity may exist, and quotes can be cancelled. The order book is not a promise.</p><h3 id="reading-the-data-a-market-produces">Reading the data a market produces</h3><div aria-label="Scrollable reference table" class="table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Data</th>
+<th>What is observed</th>
+<th>What cannot be inferred automatically</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>OHLCV bar</td>
+<td>Open, high, low, close, executed volume for an interval</td>
+<td>Order of all trades inside the bar; who initiated them</td>
+</tr>
+<tr>
+<td>Trades / tick data</td>
+<td>Time, price and executed quantity of individual trades</td>
+<td>Aggressor side unless provided or estimated with suitable context</td>
+</tr>
+<tr>
+<td>Quote updates</td>
+<td>Best bid/ask or deeper displayed prices and quantities</td>
+<td>All hidden liquidity and exact future fills</td>
+</tr>
+<tr>
+<td>Full order messages</td>
+<td>Events such as order additions, modifications, cancellations and executions, as supplied</td>
+<td>Participant identities or intent unless explicitly provided; other venues</td>
+</tr>
+<tr>
+<td>Corporate and economic data</td>
+<td>Filings, announcements, macro releases</td>
+<td>Information before its publication; later revisions as initially known</td>
+</tr>
+</tbody>
+</table></div><p>A daily candle is a summary, not a recording of the whole day. A green candle means the close exceeds the open; it does not mean more shares were bought than sold. Each executed trade has a buyer and seller. What matters for order-flow analysis is often which side was aggressive and how prices reacted.</p><h3 id="order-flow-from-first-principles">Order flow from first principles</h3><p>Order flow is a family of methods for studying the orders and trades underlying price movements. It is not one indicator. It is worth learning the mechanics before learning the patterns.</p><p>Imagine that we have five trades with known aggressor sides. Positive signed quantity means buyer-initiated, negative means seller-initiated.</p><div aria-label="Scrollable reference table" class="table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th class="numeric">Trade</th>
+<th class="numeric" style="text-align:right">Price (₹)</th>
+<th class="numeric" style="text-align:right">Quantity</th>
+<th>Aggressor</th>
+<th class="numeric" style="text-align:right">Delta</th>
+<th class="numeric" style="text-align:right">Cumulative delta</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="numeric">1</td>
+<td class="numeric" style="text-align:right">100.00</td>
+<td class="numeric" style="text-align:right">80</td>
+<td>Buy</td>
+<td class="numeric" style="text-align:right">+80</td>
+<td class="numeric" style="text-align:right">+80</td>
+</tr>
+<tr>
+<td class="numeric">2</td>
+<td class="numeric" style="text-align:right">100.00</td>
+<td class="numeric" style="text-align:right">120</td>
+<td>Buy</td>
+<td class="numeric" style="text-align:right">+120</td>
+<td class="numeric" style="text-align:right">+200</td>
+</tr>
+<tr>
+<td class="numeric">3</td>
+<td class="numeric" style="text-align:right">99.90</td>
+<td class="numeric" style="text-align:right">50</td>
+<td>Sell</td>
+<td class="numeric" style="text-align:right">-50</td>
+<td class="numeric" style="text-align:right">+150</td>
+</tr>
+<tr>
+<td class="numeric">4</td>
+<td class="numeric" style="text-align:right">100.00</td>
+<td class="numeric" style="text-align:right">150</td>
+<td>Buy</td>
+<td class="numeric" style="text-align:right">+150</td>
+<td class="numeric" style="text-align:right">+300</td>
+</tr>
+<tr>
+<td class="numeric">5</td>
+<td class="numeric" style="text-align:right">99.90</td>
+<td class="numeric" style="text-align:right">100</td>
+<td>Sell</td>
+<td class="numeric" style="text-align:right">-100</td>
+<td class="numeric" style="text-align:right">+200</td>
+</tr>
+</tbody>
+</table></div><p>The total volume is 500 shares. Aggressive buy volume is 350, aggressive sell volume is 150, and <strong>delta</strong> is +200. <strong>Cumulative volume delta (CVD)</strong> adds each interval's delta from a chosen starting point. Reset it at the session open or another explicitly defined anchor; different reset rules produce different numbers.</p><p>A <strong>footprint chart</strong> groups trades by price within a candle or chosen interval. In this example ₹100.00 has 350 buyer-initiated and zero seller-initiated shares; ₹99.90 has zero buyer-initiated and 150 seller-initiated shares. Footprint displays often place bid-side selling on the left and ask-side buying on the right, but platform conventions vary. An imbalance can be calculated at the same price or diagonally; define the convention and guard against zero or tiny denominators.</p><figure><img alt="Worked footprint and cumulative delta example" decoding="async" height="340" loading="lazy" src="../assets/images/footprint-delta.svg" width="1000"/><figcaption><span class="fig-number">Figure 4.</span>Worked footprint and cumulative delta example</figcaption></figure><p>What is interesting here? There was substantial aggressive buying, but the final price is ₹99.90, below the first trade. One possible interpretation is passive sell liquidity absorbing buyers. It is not proof. Quotes, replenishment, the intervening price path, and other trades could change the explanation. Absorption is a hypothesis about aggressive activity encountering opposing liquidity, not a synonym for a large volume bar. Exhaustion is a different hypothesis: buying or selling loses persistence or impact. Both need evidence and context.</p><p>Suppose a trader sees rising CVD but flat price near a resistance level. It may suggest that buyers are struggling to move the price; it may also reflect a large seller whose supply will eventually be exhausted. We need to observe what happens next without treating future movement as information available now.</p><p><strong>Important data boundary:</strong> True aggressor-side volume cannot be reliably reconstructed from OHLCV alone. With individual trades and quotes, classification algorithms may estimate the initiating side, and the estimates can be wrong. If the feed includes aggressor flags, confirm their meaning. NSE lists several <a href="https://www.nse.in/static/market-data/real-time-data-subscription" rel="noopener noreferrer" target="_blank">real-time market data levels, including tick-by-tick data</a>. Check the exact subscribed product, message specification, latency, historical coverage, and licensing rather than assuming a broker's candle feed provides full order flow. For my research in Indian cash equities, actual order-flow analysis remains a learning area, not an established feature of the strategy.</p><h3 id="time-and-participation">Time and participation</h3><p>A daily total, a five-minute bar and an order-book update describe different things. Volume at 11:00 AM should not be compared directly with a previous day's full-session total when estimating whether participation is unusual. A matched-clock comparison asks how much normally trades by that time. Turnover is monetary value traded; volume is quantity traded. Trade count and average trade size measure still other aspects. Delivery statistics and free float may provide context, but neither proves that institutions are accumulating a stock.</p><p><strong>Try it:</strong> Recompute the delta and CVD table if trade 4 is seller-initiated instead. Delta becomes -100. Now ask whether that changes the interpretation of price behaviour, and what information you would still need. Also calculate the fill price if the marketable buy in the order-book example is reduced to 50 shares (₹100.10 under the stated assumptions).</p><div class="chapter-nav"><a href="02-foundations.html"><span>Previous chapter</span><strong>Mathematics and finance</strong></a><a href="04-connecting-indicators.html"><span>Next chapter</span><strong>Connecting the indicators →</strong></a></div><div class="footer"><a class="toplink" href="#main">Back to top ↑</a> · <a download="learning-quant.md" href="../assets/downloads/learning-quant.md">Read Markdown source</a> · <a download="README.md" href="../assets/downloads/README.md">Learning lab</a></div></div></main></div><aside class="on-page" id="on-page" aria-label="In this chapter"></aside></body></html>

@@ -1,0 +1,202 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="AI, ML and LLMs | Learning Quant at the age of 50"><title>AI, ML and LLMs | Learning Quant at the age of 50</title><link rel="stylesheet" href="../assets/css/site.css"><script defer src="../assets/js/labs.js"></script><script defer src="../assets/js/site.js"></script><noscript><style>.sidebar input,.sidebar .filter-label,.search-results,.read-toggle,.mobile-menu{display:none!important}@media(max-width:760px){.sidebar{display:block;position:static;width:100%;max-height:none;box-shadow:none;border:0;border-bottom:1px solid var(--line)}.page{padding-top:30px}}</style></noscript></head><body data-page="chapters/10-ai-machine-learning-llms.html"><a class="skip" href="#main">Skip to content</a><div class="mobile-menu"><strong>Learning Quant</strong><button aria-controls="sidebar" aria-expanded="false" id="menu">Contents</button></div><div aria-hidden="true" class="progress" id="progress"></div><aside class="sidebar" id="sidebar"><div class="brand">Learning Quant<small class="brand-age">At the age of 50</small><small class="brand-byline">A living resource by <a href="https://prodllmsignals.substack.com/about" rel="noopener noreferrer" target="_blank">Prakash Jothiramalingam</a></small></div><label class="filter-label" for="search">Find a concept</label><input id="search" placeholder="e.g. order flow, VWAP" type="search"/><div aria-live="polite" class="search-results" id="search-results"></div><nav aria-label="Chapters"><div class="navgroup"><h3>Introduction</h3><a class="intro-nav" href="../index.html" data-page="index.html"><span>Why this?</span></a></div><div class="navgroup"><h3>Foundations</h3><a class="" href="01-what-is-quant.html" data-page="chapters/01-what-is-quant.html"><span class="navnum">01</span><span>The world of Quant</span></a><a class="" href="02-foundations.html" data-page="chapters/02-foundations.html"><span class="navnum">02</span><span>Mathematics and finance</span></a><a class="" href="03-how-markets-work.html" data-page="chapters/03-how-markets-work.html"><span class="navnum">03</span><span>How markets work</span></a></div><div class="navgroup"><h3>Thinking and research</h3><a class="" href="04-connecting-indicators.html" data-page="chapters/04-connecting-indicators.html"><span class="navnum">04</span><span>Connecting the indicators</span></a><a class="" href="05-creating-strategies.html" data-page="chapters/05-creating-strategies.html"><span class="navnum">05</span><span>Creating strategies</span></a><a class="" href="06-science-of-research.html" data-page="chapters/06-science-of-research.html"><span class="navnum">06</span><span>The science of research</span></a><a class="" href="07-testing-and-evaluations.html" data-page="chapters/07-testing-and-evaluations.html"><span class="navnum">07</span><span>Testing and evaluations</span></a></div><div class="navgroup"><h3>Tools and technology</h3><a class="" href="08-technology-and-tools.html" data-page="chapters/08-technology-and-tools.html"><span class="navnum">08</span><span>Platforms and libraries</span></a><a class="" href="09-observability.html" data-page="chapters/09-observability.html"><span class="navnum">09</span><span>Observability</span></a><a class="active" href="10-ai-machine-learning-llms.html" data-page="chapters/10-ai-machine-learning-llms.html" aria-current="page"><span class="navnum">10</span><span>AI, ML and LLMs</span></a></div><div class="navgroup"><h3>Trading</h3><a class="" href="11-risk.html" data-page="chapters/11-risk.html"><span class="navnum">11</span><span>Understanding risk</span></a><a class="" href="12-research-to-trading.html" data-page="chapters/12-research-to-trading.html"><span class="navnum">12</span><span>From research to trading</span></a><a class="" href="13-human-side.html" data-page="chapters/13-human-side.html"><span class="navnum">13</span><span>The human side</span></a></div><div class="navgroup"><h3>Continue learning</h3><a class="" href="14-learning-paths.html" data-page="chapters/14-learning-paths.html"><span class="navnum">14</span><span>Learning paths</span></a><a class="" href="15-books-and-resources.html" data-page="chapters/15-books-and-resources.html"><span class="navnum">15</span><span>Books and resources</span></a><a class="" href="16-my-learning-journey.html" data-page="chapters/16-my-learning-journey.html"><span class="navnum">16</span><span>My journey</span></a><a class="" href="17-glossary.html" data-page="chapters/17-glossary.html"><span class="navnum">17</span><span>Glossary</span></a></div></nav></aside><div class="page"><main class="article" id="main"><div class="mast"><strong>Learning resource</strong><button aria-pressed="false" class="read-toggle" id="read-toggle">Reading mode</button></div><div id="chapter-content"><h2 class="chapter-heading" data-chapter="Chapter 10" id="8-ai-machine-learning-and-llms"><span class="chapter-prefix">10. </span>AI, machine learning and LLMs</h2><p>AI was one of the reasons I became interested in this field. It has allowed me to work at a pace that would have been difficult to imagine a few years ago. But different kinds of AI solve different problems.</p><h3 id="what-can-machine-learning-help-us-investigate">What can machine learning help us investigate?</h3><div aria-label="Scrollable reference table" class="table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Problem</th>
+<th>Possible method</th>
+<th>A useful evaluation question</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Estimate a future numerical return</td>
+<td>Regression</td>
+<td>Does it improve error or ranking versus a simple baseline on unseen dates?</td>
+</tr>
+<tr>
+<td>Estimate probability of a target</td>
+<td>Classification</td>
+<td>Are predicted probabilities calibrated? Is there useful lift after costs?</td>
+</tr>
+<tr>
+<td>Rank opportunities</td>
+<td>Ranking model</td>
+<td>Do top-ranked eligible names outperform a feasible comparator?</td>
+</tr>
+<tr>
+<td>Discover similar behaviours</td>
+<td>Clustering</td>
+<td>Are groups stable and interpretable on later data?</td>
+</tr>
+<tr>
+<td>Detect changing market behaviour</td>
+<td>Change-point or regime model</td>
+<td>How soon can a change be detected without future information? How many false alarms?</td>
+</tr>
+<tr>
+<td>Detect unusual observations</td>
+<td>Anomaly detection</td>
+<td>Is it a genuine market event, bad data or an ordinary rare event?</td>
+</tr>
+<tr>
+<td>Extract information from text</td>
+<td>NLP / language models</td>
+<td>Are entities, timestamps and extracted facts correct?</td>
+</tr>
+<tr>
+<td>Explore sequential decisions</td>
+<td>Reinforcement learning</td>
+<td>Is the simulation realistic and does the policy survive independent validation and costs?</td>
+</tr>
+</tbody>
+</table></div><p>A feature is information known when the decision is made. A label is a definition of the outcome we want to learn about. Imagine 50 measurements of price, volume, volatility, sector strength and market conditions. A classifier learns a relationship between those measurements and a later outcome. If it says 65% of a particular class is likely to hit a target, are approximately 65% of comparable 0.65 forecasts successful on unseen data? That is calibration. Ranking may be good even if probabilities are not calibrated; calibration alone does not ensure profit.</p><p>A simpler two-condition rule might outperform a model using 50 features. The only way to know is to compare them on the same data and constraints. A model that recognises a strong historical relationship may be exploiting a market regime, a data defect or a feature that contains future information. Evaluate costs, turnover and capacity, not only prediction accuracy.</p><h3 id="when-does-machine-learning-become-useful-understand-the-game-first">When does machine learning become useful? Understand the game first</h3><p>I started with considerable enthusiasm for ML. The idea of feeding thousands of stock histories into a model and asking it to identify what matters is appealing. But a model learns from the problem we define, the examples we provide and the objective we give it. It does not automatically learn how we should trade.</p><p>Consider a model trained to predict whether a stock will touch a 3% target over five sessions. That sounds like a useful objective. But what if the stock first falls 8%, triggering the exit policy, and only later touches the target? What if the stock cannot be bought at the assumed entry price? What if ten candidates qualify, but we can afford only one? The label may be perfectly calculated and the model may predict it accurately, yet it is not answering the decision question we care about.</p><p>Understanding the game means knowing the market, instrument, objective, available information, relevant constraints, transaction costs and what constitutes a good outcome. It also means having enough understanding to challenge features that look attractive but add little new information. Several momentum indicators, for example, may be different transformations of the same price series. A model may find useful interactions, but feeding it more correlated features is not a guarantee of better results.</p><div aria-label="Scrollable reference table" class="table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Before adding ML</th>
+<th>With ML</th>
+<th>How to decide whether it helps</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Measure a clear phenomenon, such as a sustained price advance</td>
+<td>Estimate a conditional probability or rank comparable opportunities</td>
+<td>Compare against a simple momentum rule and relevant benchmark</td>
+</tr>
+<tr>
+<td>Understand the actual trading constraints</td>
+<td>Optimise the model for a decision-relevant objective</td>
+<td>Evaluate realistic costs, fill assumptions, losses and capacity</td>
+</tr>
+<tr>
+<td>Establish a point-in-time dataset and validation protocol</td>
+<td>Train and tune models on development data</td>
+<td>Evaluate frozen models on later untouched data</td>
+</tr>
+<tr>
+<td>Record failures and alternative explanations</td>
+<td>Investigate feature interactions and model errors</td>
+<td>Check robustness, calibration, drift and incremental value</td>
+</tr>
+</tbody>
+</table></div><p>This does not mean we must master the market before touching ML. Using ML to explore relationships can itself improve our understanding. The important distinction is between using a model to learn something about the game and trusting a model to play the game with money. The latter needs stronger evidence.</p><p>Sometimes a simple rule wins. Sometimes the relationships are sufficiently complex that ML contributes real value. There is no reason to choose either in advance. My preference now is to establish the question, a reliable dataset and a simple comparison first, then let the experiment tell me whether a model improves the result.</p><h3 id="where-llms-can-help-and-where-i-am-cautious">Where LLMs can help and where I am cautious</h3><div aria-label="Scrollable reference table" class="table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Use</th>
+<th>What I expect</th>
+<th>How to verify</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Learning a concept</td>
+<td>Explanation, examples, alternative perspectives</td>
+<td>Compare with primary material; work an example myself</td>
+</tr>
+<tr>
+<td>Coding and test design</td>
+<td>Implementation and faster experimentation</td>
+<td>Unit tests, known fixtures, source parity, reproducible runs</td>
+</tr>
+<tr>
+<td>Research design</td>
+<td>Candidate hypotheses, confounders and critiques</td>
+<td>Human review, predeclared experiment and rejection criteria</td>
+</tr>
+<tr>
+<td>Extracting information</td>
+<td>Structured evidence from documents</td>
+<td>Check citations, timestamps and source passages</td>
+</tr>
+<tr>
+<td>Evidence interpretation</td>
+<td>Connected chronological observations and possible explanations</td>
+<td>Freeze identical evidence, compare against blinded human readings and baseline rules</td>
+</tr>
+<tr>
+<td>Trade recommendation</td>
+<td>An additional input to a decision</td>
+<td>Only consider deployment after demonstrating incremental value, risk control and repeatability</td>
+</tr>
+</tbody>
+</table></div><p>If a number can be calculated deterministically, write and test code for it. Let an LLM help write the code and interpret its output; don't depend on its unaudited arithmetic. Keep measurements, model interpretations and trade decisions separate. A convincing explanation of yesterday's chart is not evidence of predictive skill. Do not give a model future outcomes while asking it to explain a decision at the earlier cutoff.</p><h3 id="use-ai-as-a-coach-first-then-as-a-developer">Use AI as a coach first, then as a developer</h3><p>If I don't understand a concept, my first conversation with an LLM should not be about implementing it. It should be about understanding it.</p><p>Suppose I want to use Anchored VWAP. Instead of asking for Python code, I can ask the model to explain what the anchor represents, why different anchors produce different values, and how an anchor could have been identified at the time rather than with the benefit of hindsight. I can ask it to walk through a small numerical example. Then I can try another example myself and compare my answer with the calculation and the original source. I should also ask when the concept might not be useful and what it cannot tell me.</p><p>Once I can explain the idea, its assumptions and limitations in my own words, I am in a much better position to use AI to accelerate development. I can define the contract, provide examples, identify edge cases and ask the model to write the implementation and tests. I do not need to write every line of code myself. But I need to know what I expect the code to do.</p><p>Here is a way to practise this:</p><div aria-label="Scrollable reference table" class="table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Step</th>
+<th>What I do</th>
+<th>What AI can help with</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Learn</td>
+<td>Read the source and identify what I don't understand</td>
+<td>Explain, give counterexamples and ask me questions</td>
+</tr>
+<tr>
+<td>Check my understanding</td>
+<td>Solve a small example without relying on the answer</td>
+<td>Challenge my reasoning and point out gaps</td>
+</tr>
+<tr>
+<td>Specify</td>
+<td>Define the inputs, output, cutoff, assumptions and exceptions</td>
+<td>Review the specification for ambiguity</td>
+</tr>
+<tr>
+<td>Build</td>
+<td>Decide the smallest useful implementation</td>
+<td>Write code and propose tests</td>
+</tr>
+<tr>
+<td>Verify</td>
+<td>Compare against independent reference calculations and data</td>
+<td>Generate fixtures, inspect failures and suggest additional tests</td>
+</tr>
+<tr>
+<td>Evaluate</td>
+<td>Decide whether the capability adds information or improves decisions</td>
+<td>Help design experiments and analyse the results</td>
+</tr>
+</tbody>
+</table></div><p>The test cases should include missing data, unusual market conditions, an anchor that was not known until later and a correction in the source data. A plausible implementation that silently uses future information is still wrong. Test thoroughly, regardless of how confidently the LLM says that it has implemented the feature correctly. AI can help create the tests, but tests that simply repeat the assumptions of the generated code are not independent verification.</p><h3 id="if-claude-can-compose-music-can-it-trade">If Claude can compose music, can it trade?</h3><p>We can ask Claude to compose a piece of music. We can also ask it to generate a trading strategy, write the code and even suggest which stock to buy. These are remarkable capabilities.</p><p>But let me ask a slightly different question. If you have listened to a piece of music created by Claude, how many times did you go back and play it? And how many times did you listen to <em>Vaseegara</em> when it first came out?</p><p>I am not suggesting that AI cannot create good music. Nor am I suggesting that a human will always make better trading decisions. I am questioning the assumption that the ability to produce something is the same as the ability to produce something of lasting value.</p><p>In music, I can decide for myself whether I want to listen to a composition again. In trading, I need a different kind of evidence. Does the idea work beyond the examples used to develop it? Does it survive costs, changes in market conditions and real execution? Does it fit my risk and capital constraints? Can I reproduce and improve the process?</p><p>A beautiful explanation or an impressive demonstration might be a reason to investigate further. It is not an answer to those questions. If an AI-generated strategy eventually meets the same standards as any other strategy, I would judge it by that evidence, not by who or what created it.</p><h3 id="four-tests-before-using-an-llm-in-a-decision-process">Four tests before using an LLM in a decision process</h3><p><strong>Reliability.</strong> Does its involvement improve actual decisions compared with a simple rule or human interpretation? Test outcomes blind and include rejected candidates and cases where its explanations conflict with the evidence. Assess factual accuracy as well as returns.</p><p><strong>Repeatability.</strong> Run identical frozen inputs and instructions multiple times. Record model version, configuration, evidence and responses. Measure agreement, unsupported claims and which decisions change. A repeatable wrong answer is still wrong. Deterministic validation, constrained outputs and human review may help.</p><p><strong>Timeliness.</strong> A model that takes longer than the time available to trade is not useful for that decision. Evaluate end-to-end data freshness, inference latency, retries and timeouts rather than only model speed.</p><p><strong>Economics.</strong> A few hundred analyses each day, with repeated checks, could cost more than the value they add. Estimate cost per decision, not just token price. Compare the marginal improvement against all costs. Screen cheaply and reserve expensive interpretation for a shortlist if the evidence supports doing so.</p><blockquote>
+<p><strong>From my experience:</strong> The biggest mistake I made was trying to outsource domain knowledge to LLMs. I could ask an LLM to implement indicators, backtest combinations and explain a stock. But I didn't always know enough to ask the right questions or challenge the conclusions. As I began reading more about markets and interpreting price-volume sequences, the questions I asked changed. AI became a better tool because I was becoming a better user of it. I have not established that an LLM can independently generate a profitable trading decision process.</p>
+</blockquote><p><strong>Try it:</strong> Give an LLM the hypothetical paths from Chapter 4 without revealing any subsequent outcomes. Ask for observations, interpretations, contradictions and missing evidence as separate fields. Repeat with the same input. Check every factual claim against the chart, and compare the interpretations. Don't use its output as a trade recommendation. This is a test of interpretation, not prediction.</p><h3 id="llm-as-a-judge-can-ai-help-evaluate-ai">LLM as a judge: can AI help evaluate AI?</h3><p>If we use an LLM to read evidence for hundreds of stocks, reviewing every response manually becomes difficult. One approach is to use another model as an evaluator. This is often called <strong>LLM-as-a-judge</strong>. It can compare two interpretations, check whether an explanation follows a rubric, or identify claims that are not supported by the supplied evidence.</p><p>There are also specialised decision models such as Jev. Instead of generating a written assessment, a Jev-style model answers a question using specified choices or a rubric and returns probabilities over the allowed labels. This is a useful option when the evaluation needs a structured output rather than another long explanation. See <a href="https://openrouter.ai/blog/tutorials/jev-vs-llm-as-a-judge/" rel="noopener noreferrer" target="_blank">Jev versus LLM-as-a-judge</a> and the <a href="https://huggingface.co/docs/transformers/model_doc/jev" rel="noopener noreferrer" target="_blank">JEV model documentation</a>. The probabilities concern the evaluator's answer to a particular question. They are not probabilities that a stock will rise, and their calibration cannot be assumed for our task.</p><h4 id="a-worked-example-evaluating-an-interpretation">A worked example: evaluating an interpretation</h4><p>Imagine that at 3:25 PM the frozen evidence tells us that a stock is 0.8% below its session high, above its VWAP, has lost 0.4% in the last 30 minutes, and has traded 1.4 times the volume observed during the comparable period. There is no aggressor-side order-flow data. These are hypothetical measurements, not a trade recommendation.</p><p>An LLM concludes: "The stock is near its high, buyers are aggressively accumulating shares, and the price has continued to rise over the last 30 minutes."</p><p>How should we evaluate this answer?</p><div aria-label="Scrollable reference table" class="table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Evaluation question</th>
+<th>Reference judgement</th>
+<th>How to evaluate</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Does the report correctly describe the location relative to the high?</td>
+<td>Supported</td>
+<td>Compare numeric values with the frozen input</td>
+</tr>
+<tr>
+<td>Did the price rise during the last 30 minutes?</td>
+<td>Contradicted</td>
+<td>Deterministic check of the signed return</td>
+</tr>
+<tr>
+<td>Does the evidence establish aggressive accumulation?</td>
+<td>Not established</td>
+<td>No aggressor-side data; separate inference from observation</td>
+</tr>
+<tr>
+<td>Does the explanation acknowledge the recent decline?</td>
+<td>No</td>
+<td>Check whether a material contradiction is omitted</td>
+</tr>
+<tr>
+<td>Will this stock reach a 3% target?</td>
+<td>Unknown at decision time</td>
+<td>Separate outcome study on subsequently revealed data</td>
+</tr>
+</tbody>
+</table></div><p>For the interpretation questions, we could ask a judge to choose among <strong>supported</strong>, <strong>contradicted</strong>, <strong>insufficient evidence</strong> and <strong>not applicable</strong>, with a source reference or short justification if the evaluator supports it. A typed evaluator may instead return a probability distribution over these choices. Objective arithmetic should still be checked in code. A judge should not be allowed to excuse a numerical error because the rest of the explanation sounds good.</p><h4 id="who-judges-the-judge">Who judges the judge?</h4><p>A second model is not automatically an independent source of truth. It may share the first model's assumptions, prefer longer explanations, overlook a missing fact or agree with a confident but incorrect answer. It may also behave differently when the order of two responses changes. The same applies to a specialised decision model.</p><p>Build a small set of reference cases with independently checked observations. Include correct answers, subtle mistakes, missing evidence, contradictions and cases on which knowledgeable reviewers disagree. Keep the eventual trading outcome hidden during interpretation evaluation. Freeze the rubric and versions, then compare judge decisions against references on a held-out set. Measure false acceptance of unsupported claims, false rejection of valid claims, performance on contradictory cases, repeatability, latency and cost. If using judge probabilities to route cases to a human, test their calibration and measure the errors that remain among accepted cases. Review a sample of confident passes as well as failures. Record disagreements instead of manufacturing certainty.</p><p>Finally, keep three separate questions in the evaluation report:</p><ul>
+<li>Did the model describe the available information correctly?</li>
+<li>Did it make a reasonable, appropriately qualified interpretation?</li>
+<li>Did using that interpretation improve trading decisions on independent evidence, after costs and risk?</li>
+</ul><p>The first can often be checked objectively. The second may involve judgement. The third needs a trading evaluation, not another language model's approval. I see LLM judges and decision models as ways to improve the efficiency of evaluation, not to transfer responsibility for trading decisions to another AI system. I have not established that Jev or another judge improves our trading results.</p><p><strong>Try it:</strong> Write three deliberately different interpretations of the hypothetical case above. Ask a judge to classify each factual claim and inference using the four labels. Check the decisions manually, reverse the order of the examples and compare results. Keep a separate record of what remains uncertain.</p><div class="chapter-nav"><a href="09-observability.html"><span>Previous chapter</span><strong>Observability</strong></a><a href="11-risk.html"><span>Next chapter</span><strong>Understanding risk →</strong></a></div><div class="footer"><a class="toplink" href="#main">Back to top ↑</a> · <a download="learning-quant.md" href="../assets/downloads/learning-quant.md">Read Markdown source</a> · <a download="README.md" href="../assets/downloads/README.md">Learning lab</a></div></div></main></div><aside class="on-page" id="on-page" aria-label="In this chapter"></aside></body></html>

@@ -1,0 +1,21 @@
+# Strategy research worksheet
+
+- Research ID / version / date:
+- Question:
+- Economic or behavioural rationale:
+- Alternative explanations:
+- Instrument, universe, eligibility, liquidity constraints:
+- Timeframe, decision cutoff and earliest feasible entry:
+- Sources, data version, availability timestamp and corporate-action policy:
+- Features (formula, timeframe, warmup, units, missing-data handling):
+- Label (terminal return, first touch or other; horizon; gross/net):
+- Baseline and comparable groups:
+- Selection, ranking and maximum simultaneous positions:
+- Order types, fill, spread, market-impact and cost assumptions:
+- Position size, portfolio constraints, exit and risk policy:
+- Development and confirmation periods; overlap/purge policy:
+- Metrics, uncertainty method, market-regime and stress checks:
+- Rejection criteria / stop conditions:
+- Experiments attempted (including failures):
+- Frozen code/data/parameter version:
+- Result / limitations / next research question:
