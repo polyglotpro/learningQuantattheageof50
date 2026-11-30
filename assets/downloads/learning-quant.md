@@ -1135,45 +1135,327 @@ This is one of the reasons I am not adding new trading capital at present. I wan
 
 **Try it:** Use the [decision journal template](decision-journal.csv) to document an observation without trading. Record what you knew, your hypothesis, the evidence against it, your planned action and when you would review the outcome. Leave the outcome columns blank until the horizon has passed. Review the decision before you review the profit.
 
-## 13. The human side: small wins, patience and practice
+## 13. The human side of trading
 
-It is one thing to understand probability in a book. It is another thing to accept three consecutive losses when your own money is involved. It is one thing to define entry rules. It is another thing to watch a rejected stock rise without you. Real trading exposes a different set of skills.
+Think about something you wanted to learn at some point in your life. Playing a musical instrument, learning a new language, running a marathon or perhaps learning to program.
 
-### Why small wins matter
+You started with a lot of enthusiasm. You bought books, watched videos, spoke to people who were good at it and spent considerable time learning.
 
-One of the reasons short-cycle trading interests me is the shorter feedback period. If I am researching an opportunity that unfolds over a few sessions, I can examine the outcome sooner than if I wait a year. That makes it easier to maintain interest in the learning process. I also appreciate the psychological satisfaction of a small successful trade. When you spend hours reading, coding and running experiments, a visible sign of progress matters.
+How many of those things did you actually continue doing?
 
-But there is an important distinction between financial wins and learning wins. A single profitable trade is encouraging; it is not evidence that I have discovered a repeatable advantage. A losing trade does not mean I learnt nothing. Correcting a data error, rejecting a flawed hypothesis, discovering a contradiction, avoiding an unsuitable entry or reproducing an earlier experiment are also small wins. They give me something to measure and build on without depending on what the market happened to do today.
+I think this is an important question when we talk about learning Quant.
 
-A short horizon is not inherently safer or more profitable. Frequent trading can increase costs, emotional pressure and the temptation to act for its own sake. Short feedback cycles may provide more opportunities to observe, but observations can be correlated and noisy. The aim is to shorten the learning loop, not to force more trades. Keep the risk and decision criteria unchanged just because you want a win.
+There is no shortage of material telling us what to learn, which indicators to use, how to build trading strategies or how to backtest them. But there is very little discussion about what it takes to sustain this journey.
 
-### What should we practise besides mathematics and code?
+How do we keep ourselves motivated? How do we deal with disappointments? How do we know we are getting better? What happens when we put in a lot of effort and have very little to show for it?
 
-| Area | What it can teach | A way to practise |
-| --- | --- | --- |
-| Stoicism | Distinguish what I control from what I cannot control | Judge the quality of preparation and decision, not whether the price cooperated |
-| Probability and decision theory | Reason under uncertainty | Record a forecast and its basis; assess calibration over many cases |
-| Game theory | Reason about participants who react to one another | Ask how visible liquidity, crowding or other actions could change an opportunity |
-| Behavioural psychology | Notice fear, greed, hindsight, confirmation bias and overconfidence | Document evidence against a favoured idea before committing |
-| Market microstructure | Understand how orders, liquidity and prices interact | Reconstruct small order-book examples, then study suitable real data |
-| Journaling | Identify patterns in my own decisions | Review comparable decisions and rule deviations, not only transactions |
-| Selectivity | Know when to act and when to do nothing | Record decisions not to trade; consider additional exposure only under a validated risk policy |
+And unlike many other things we learn in life, trading has an additional complication. We can lose money in the process of learning.
 
-These are useful learning areas, not a claim that every successful trader studies all seven or follows the same path. Game theory and behavioural finance are broad subjects. Stoicism is a philosophy, not an empirically validated trading rule. Selective aggression should not mean taking more risk because a setup feels especially exciting.
+### The Progress Principle: we all need small wins
 
-### Some biases worth recognising
+I have always liked the idea of the Progress Principle, something Tomasz Tunguz has written about in his article [The Antidote to Burnout is Progress](https://tomtunguz.com/burnout/).
 
-Confirmation bias makes it tempting to search for information supporting a trade I already want to take. Hindsight bias makes a move look obvious after it happens. Loss aversion can lead to holding losers longer or changing exits to avoid admitting a loss. Recency bias can turn a few recent wins or losses into a broad conclusion about a strategy. Overconfidence can make a convincing explanation feel like an accurate forecast. Outcome bias can reward a bad decision because it happened to make money.
+The concept comes from the work of Teresa Amabile and Steven Kramer, who studied people's experiences at work. Their research found that a sense of advancement in work people cared about had a significant influence on their motivation.
 
-A journal is useful only if I can review what I actually thought at the time. Writing a polished explanation after the outcome is not the same thing. A pre-trade journal with timestamps, uncertainty, evidence and constraints allows a more honest comparison. A post-trade journal should document what changed, without silently rewriting the earlier record.
+It doesn't always have to be a big achievement. Small wins matter.
 
-### Practice is how knowledge becomes skill
+Think about your own experiences at work. There are days when you work for ten hours and go home feeling frustrated. There are other days when you solve one problem that has been bothering you for a week, and you go home feeling good.
 
-A musician practises scales, but eventually has to learn how to compose, play and listen. For a trader, the equivalent is reading charts without future information, comparing contrasting cases, reviewing decisions, studying different market environments and testing interpretations. Simulation and shadow trading allow some of this practice without capital at risk. Live trading adds execution and emotional realities, but should not be used as a substitute for validating an idea or learning basic risk management.
+What makes the difference? Often, it is the feeling that you have moved forward.
 
-Experience alone can also reinforce bad habits. Practice must include feedback that challenges us. It is more useful to study a failed breakout alongside a successful one than to collect ten attractive examples. We should periodically ask whether we are seeing a genuine improvement in decisions or simply becoming better at explaining what already happened.
+I think learning Quant is no different.
 
-**Try it:** At the end of a week, count learning wins separately from financial wins. Pick one recurring process problem. Define a concrete improvement you can test next week without taking more risk. Record how you will tell whether it helped.
+Imagine spending weeks learning technical indicators, reading books, collecting data, building a trading system and running hundreds of experiments. At the end of it, you are still not sure which stock to buy tomorrow.
+
+It can be quite frustrating.
+
+This is one of the reasons I chose to explore short-cycle trading. I wanted a relatively short feedback loop. I wanted to make a decision, observe what happened over the next few days, understand what I got right or wrong and go back to learning.
+
+I needed those small wins to keep myself going.
+
+But there is a danger here. What happens if the only win we recognise is making money?
+
+We may start trading because we need that feeling of progress. We may take a trade even when we are not convinced about the opportunity. A day without a trade starts feeling like a wasted day.
+
+Over time, I have come to appreciate that there are different kinds of wins.
+
+Understanding why a stock did not move as I expected is a win. Discovering that something I believed for weeks was wrong is a win. Finding a mistake in my research is a win. Being able to look at a chart today and see something I would not have noticed a month ago is a win.
+
+Even deciding not to trade can be a win.
+
+Of course, the objective of trading is eventually to make money. We cannot keep losing money and tell ourselves that we are learning. But during the learning process, we need ways of recognising progress beyond our profit and loss statement.
+
+### Are we getting better?
+
+This is a surprisingly difficult question to answer.
+
+Suppose you made money on eight out of ten trades last month. This month, you made money on only five out of ten.
+
+Have you become a worse trader?
+
+Maybe. Maybe not.
+
+What if you took unnecessary risks last month and happened to be lucky? What if your decisions this month were better, but the market conditions were less favourable?
+
+Imagine two people learning to trade.
+
+One makes money buying a stock based on a recommendation from a friend. The other spends time researching a stock, understands the opportunity, manages the risk and still ends up losing money.
+
+Who has made more progress in learning to trade?
+
+The problem with financial markets is that the quality of a decision and the outcome of that decision do not always agree.
+
+This is something we need to get comfortable with.
+
+We should certainly measure financial performance. But we should also ask whether we are becoming better at identifying opportunities, interpreting evidence, recognising risks and making decisions.
+
+Otherwise, we may end up rewarding ourselves for bad decisions and punishing ourselves for good ones.
+
+### The things we don't normally associate with trading
+
+I came across an interesting post that discussed some of the things traders should study: Stoicism, probability, game theory, behavioural psychology, market microstructure, journaling and selective aggression.
+
+It made me think about how narrow our understanding of learning to trade can sometimes be.
+
+We spend hours trying to understand RSI, MACD, moving averages and volume. How much time do we spend trying to understand ourselves and the other people participating in the market?
+
+#### Stoicism: not everything is in our control
+
+You spend two hours researching a stock. You look at its price movements, volume, financial information and market conditions. You are reasonably convinced about the opportunity and decide to buy.
+
+The following morning, it opens 4% lower.
+
+How do you react?
+
+Do you get angry? Do you start questioning everything you have learned? Do you immediately look for another stock to recover the money?
+
+One of the ideas I find useful in Stoicism is the distinction between what is within our control and what is not.
+
+I can control the research I do. I can decide which opportunities I participate in, how much capital I risk and how I respond when things change.
+
+I cannot control what the market does tomorrow.
+
+That does not mean I should simply accept every loss without questioning it. There may be something wrong with my research or my decision. I need to investigate that.
+
+But there is little value in spending my energy being upset about something I cannot change.
+
+This is much easier to understand when reading a book than when watching your own portfolio lose value.
+
+#### Probability: learning to live with uncertainty
+
+Most of us like certainty.
+
+We want to know whether a stock will go up tomorrow. We want to know whether the strategy we have spent months building will work. We want someone to tell us that we are making the right decision.
+
+Unfortunately, markets don't offer us that certainty.
+
+Even if we have researched a strategy with a historical win rate of 70%, the next five trades could all result in losses.
+
+Imagine experiencing those five losses after spending months building the strategy.
+
+Would you still believe in it? Would you change the parameters? Would you abandon it and start looking for a new strategy?
+
+Understanding probability mathematically is one thing. Developing the ability to make decisions under uncertainty is another.
+
+We need both.
+
+#### Game theory: there are other people playing this game
+
+When we look at a stock, we usually look at it from our own perspective.
+
+I think the stock will go up. I want to buy it at this price. I want to make a certain percentage of profit.
+
+But who is selling the stock to me?
+
+Why might someone be willing to sell when I am convinced that it is a good opportunity?
+
+Perhaps they bought it a month ago and are happy with their returns. Perhaps they need to reduce their exposure to a particular sector. Perhaps they have a completely different view of the company. Perhaps they operate on a different timeframe.
+
+We are all looking at the same stock, but we are not necessarily playing the same game.
+
+Game theory is an interesting subject to explore because it encourages us to think about situations where our outcomes depend partly on the decisions of others.
+
+We cannot know what everyone else is thinking. But recognising that other participants have different objectives, constraints and timeframes changes the way we look at markets.
+
+#### Behavioural psychology: we have patterns too
+
+As Quant traders, we spend a considerable amount of time looking for patterns in data.
+
+What about the patterns in our own behaviour?
+
+Have you ever decided not to buy a stock, watched it go up the following day and regretted your decision?
+
+What did you do the next time you encountered a similar opportunity? Were you a little less patient? Did you ignore something that would normally have stopped you from buying?
+
+Or consider what happens after a few successful trades. Suddenly, the strategy seems better than it did a week ago. We become more confident. We may even start increasing our position sizes.
+
+Nothing about the quality of our research may have changed. Our recent experience has changed.
+
+There are names for many of these behaviours: recency bias, confirmation bias, loss aversion, overconfidence and fear of missing out.
+
+Knowing their names is useful. Recognising when we are doing these things is far more useful.
+
+Perhaps, alongside studying stock behaviour, we should spend some time studying our own trading behaviour.
+
+#### Market microstructure: what is happening behind the chart?
+
+A green candle. A red candle. A sudden increase in volume.
+
+It is easy to forget that these are the results of decisions being made by different market participants, including automated systems.
+
+Why are some buyers willing to pay higher prices? Why does a stock sometimes stop falling even when there is considerable selling? Why does a relatively small amount of trading sometimes move the price significantly?
+
+Understanding liquidity, order flow, spreads and how trades take place helps us look beyond the visual patterns on a chart.
+
+We begin to ask different questions.
+
+Instead of simply noticing that a stock has gone up by 3%, we start wondering what happened during that movement. What does the available evidence tell us? What are we assuming?
+
+We may not always find an answer. But we become more aware of the difference between what we observe and what we think is happening.
+
+#### Journaling: have a conversation with your past self
+
+Imagine going back to a trade you took three months ago.
+
+You know the stock, the entry price, the exit price and how much money you made or lost.
+
+But do you remember why you bought it?
+
+What were the other stocks you were considering? What did you see in this particular stock? Were there things you were concerned about but chose to ignore?
+
+A trading journal is an opportunity to capture what we were thinking when we made a decision.
+
+Not what we think we were thinking after we know the outcome.
+
+I find the second part particularly important. Once we know that a stock has gone up, we can usually find several convincing reasons why it went up. Would we have identified those same reasons before it happened?
+
+We should also record some of the opportunities we decided not to pursue. There is much to learn from those decisions.
+
+Imagine having a year's worth of such observations. We would have a rather interesting dataset about ourselves, not just about the markets.
+
+#### Selective aggression: sitting on your hands
+
+Imagine spending several hours analysing the market and coming to the conclusion that there is nothing worth buying today.
+
+What do you do?
+
+Close your laptop?
+
+It sounds simple, but there is something uncomfortable about putting in all that effort and doing nothing.
+
+We like to act. We like to feel productive. We want something to show for the time we have spent.
+
+Markets have no obligation to provide us with a good trading opportunity every day.
+
+The idea of selective aggression is interesting because it involves developing two seemingly opposite abilities. The patience to wait for the right opportunity and the confidence to act when it presents itself.
+
+Acting does not mean taking excessive risk. It means being prepared to make a decision when the evidence supports it, within the limits we have set for ourselves.
+
+Sometimes the best trading decision for the day is not to trade at all.
+
+We should be comfortable with that.
+
+### Reading books does not make us traders
+
+I enjoy reading. One of the pleasures of learning Quant has been discovering books on subjects I had never explored before.
+
+But there is a difference between understanding something when an author explains it and being able to recognise it ourselves.
+
+Take accumulation and distribution, for example.
+
+An author shows us a chart, explains the price and volume movements and tells us how the stock subsequently behaved. It all makes sense. We turn the page feeling that we have understood the concept.
+
+The following day, we look at a stock that is actually trading. Is it undergoing accumulation? Is it distribution? Is it just moving sideways?
+
+Suddenly, things are not so obvious.
+
+Think about learning to swim. You can read about breathing techniques, watch videos and understand the mechanics of swimming. At some point, you need to get into the water.
+
+We need to create similar opportunities to practise what we are learning about markets.
+
+Replay historical charts without looking at what happened next. Observe stocks as they move through the trading session. Compare stocks that behaved similarly but produced different outcomes. Write down your interpretation and revisit it later.
+
+Much of this practice can be done without risking money.
+
+And when something we thought we understood turns out to be more complicated, that is not wasted effort. We have discovered something we need to learn better.
+
+Another small win.
+
+### Building trust in ourselves
+
+Coming from a technology background, I initially thought that having better data, more sophisticated systems and access to AI would give me a significant advantage.
+
+I still believe these things are useful. But I am beginning to appreciate another problem.
+
+Imagine that your trading system recommends a stock. You have spent months developing it. You have access to historical research, technical indicators and a detailed explanation of the opportunity.
+
+Are you comfortable putting your own money behind that decision?
+
+What happens after three consecutive losses?
+
+Building a system and developing trust in that system are different things.
+
+I think trust develops gradually, as we understand why the system behaves the way it does, where it fails, what we have tested and what we have not.
+
+It also comes from learning to recognise when the evidence is insufficient.
+
+There is a difference between blindly trusting a system and having enough understanding to decide when to trust it.
+
+No amount of confidence in ourselves or our technology should prevent us from questioning our approach when the evidence changes.
+
+### Give yourself time
+
+I started this journey at the age of 50, after spending more than 25 years in technology.
+
+One of the interesting things about starting something new at this stage of life is that you go from being someone with considerable experience in one field to being a beginner in another.
+
+There is something enjoyable about that. There is also something uncomfortable about it.
+
+You want to learn faster. You want to connect the dots. You want to use everything you already know to accelerate the journey.
+
+But some things take time.
+
+Understanding how markets behave across different conditions takes time. Developing judgement takes time. Experiencing the consequences of our decisions and learning from them takes time.
+
+We should not put ourselves under unnecessary pressure to become profitable within a particular number of months. Nor should we risk more capital simply because we want to learn faster.
+
+There is value in slowing down, revisiting something we read a few months ago and discovering that we understand it differently today.
+
+That is progress too.
+
+### Something to try
+
+At the end of every week, alongside reviewing your trading performance, spend a few minutes asking yourself these questions.
+
+- What did I learn this week that I didn't know last week?
+- Did I change my mind about anything?
+- Which decision am I most satisfied with, irrespective of its outcome?
+- Did I take any trades simply because I wanted to trade?
+- Is there something I am repeatedly getting wrong?
+- What is one thing I want to understand better next week?
+
+Keep a record of your answers.
+
+Come back to them after a few months. You may discover that you have made considerably more progress than you thought.
+
+### Some interesting reading
+
+There are several subjects here that are worth exploring independently of trading.
+
+- [The Antidote to Burnout is Progress](https://tomtunguz.com/burnout/) by Tomasz Tunguz
+- [The Power of Small Wins](https://hbr.org/2011/05/the-power-of-small-wins) by Teresa Amabile and Steven Kramer
+- The Progress Principle by Teresa Amabile and Steven Kramer
+- Thinking in Bets by Annie Duke
+- Trading in the Zone by Mark Douglas
+- The Mental Game of Trading by Jared Tendler
+- The Daily Trading Coach by Brett Steenbarger
+- Meditations by Marcus Aurelius
+- The Psychology of Money by Morgan Housel
+- Peak by Anders Ericsson and Robert Pool
+
+You don't need to read all of these before you start trading. Pick something that addresses a difficulty you are currently experiencing.
+
+Sometimes, the next book we need to read may have very little to do with financial markets.
 
 ## 14. How to learn Quant: different paths, shared questions
 
