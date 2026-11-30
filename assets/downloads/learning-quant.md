@@ -906,6 +906,28 @@ The first can often be checked objectively. The second may involve judgement. Th
 
 The objective isn't to win every trade. It is to survive the losses, costs and uncertainty of a process that may not work. Risk management is a discipline across the entire system, not an exit rule added at the end.
 
+### The mathematics of becoming a profitable trader
+
+Imagine you are comparing two traders. One is right seven times out of ten. The other is right only four times out of ten. Who would you rather be?
+
+When we start learning to trade, it is natural to spend most of our time trying to find stocks that will go up. We want to be right more often. But being right and making money are two different things.
+
+Suppose the first trader makes ₹100 when right and loses ₹300 when wrong. Over ten trades with seven winners, that is ₹700 made and ₹900 lost. The second trader makes ₹300 when right and loses ₹100 when wrong. Four wins and six losses produce ₹1,200 made and ₹600 lost. Before costs, the first trader loses ₹200 and the second makes ₹600.
+
+Five numbers help us understand why this happens. They are not independent of one another.
+
+| Metric | The question it helps us answer |
+| --- | --- |
+| Win rate | How often do my trades make money? |
+| Risk and reward | How much do I stand to gain compared with what I risk, and what do I actually gain or lose? |
+| Expectancy | On average, how much do I make or lose per trade? |
+| Profit factor | How much gross profit do I make for every rupee of gross loss? |
+| Drawdown | How far does my capital fall from a previous peak along the way? |
+
+Win rate and realised gains and losses help determine expectancy and profit factor. Drawdown tells us something different: how those outcomes are experienced over time. Position size, the order of wins and losses and overlapping positions all matter.
+
+The idea of bringing these numbers together was inspired by the illustrated *Mathematics of Trading* by @Jtrader. The examples here are our own. The original post URL has not been verified.
+
 ### Expected value: why win rate is not enough
 
 Two hypothetical strategies use equal-sized trades. Gains and losses are simple percentage returns per trade, not compounded portfolio returns.
@@ -920,11 +942,77 @@ Two hypothetical strategies use equal-sized trades. Gains and losses are simple 
 
 Expected return = probability of a win × average win − probability of a loss × average loss magnitude − costs. Actual returns can have a distribution far more complicated than two outcomes. If trades differ in size, costs vary or there are breakeven trades, account for them. Expected value is an estimate, not a promise. A small sample may give unreliable estimates of rare losses.
 
-Interactive exercise: available on the website.
+### Risk and reward: what does 1R actually mean?
+
+Suppose I buy a share at ₹100 and plan to exit if it reaches ₹98. My planned risk is ₹2 per share. If my target is ₹104, my planned reward is ₹4 per share. In risk-to-reward notation, that is 1:2.
+
+Traders often express outcomes in units of risk, called **R**. If the planned risk on a position is ₹1,000, a ₹2,000 profit is +2R and a ₹500 loss is −0.5R. It becomes easier to compare outcomes across trades of different sizes.
+
+But a target is not a realised gain, and a stop is not a guaranteed fill. I may exit before the target, or a stock may gap below my stop. When evaluating a strategy, use actual gains and losses (or a realistic execution model), not just the planned risk-reward ratio. The actual loss can be greater than 1R.
+
+### How win rate and reward work together
+
+Let p be the fraction of winning trades, W the average winning amount, L the average losing amount (expressed as a positive number), and C the average round-trip cost. For a simple model with only wins and losses:
+
+- Gross expectancy = p × W − (1 − p) × L
+- Net expectancy = gross expectancy − C
+- Break-even win rate = (L + C) / (W + L), provided W + L is positive.
+
+Use the same units throughout: rupees, percentage returns on equal-sized positions, or R. If there are breakeven trades, differing costs or different position sizes, account for them explicitly.
+
+The table below assumes that the average realised loss is 1R, with no trading costs. The column headings are the realised loss-to-win ratios, not promised targets.
+
+| Win rate | 1:1 | 1:1.5 | 1:2 | 1:3 |
+| --- | ---: | ---: | ---: | ---: |
+| 30% | −0.40R | −0.25R | −0.10R | +0.20R |
+| 40% | −0.20R | 0.00R | +0.20R | +0.60R |
+| 50% | 0.00R | +0.25R | +0.50R | +1.00R |
+| 60% | +0.20R | +0.50R | +0.80R | +1.40R |
+| 70% | +0.40R | +0.75R | +1.10R | +1.80R |
+
+Before costs, the break-even win rates for these ratios are 50%, 40%, about 33.3% and 25% respectively. Costs increase the required win rate. Notice how a 40% win rate with an average win twice the average loss is profitable in this simplified model, while a 60% win rate can still lose money if the average loss becomes large enough.
+
+### Profit factor: another way to look at the same trades
+
+Expectancy tells us what the average trade earns. Profit factor compares the total positive P&L with the absolute total negative P&L. A gross profit factor of 1.5 means that for every ₹100 lost on losing trades, the winning trades made ₹150, before costs.
+
+Gross profit factor = sum of gross winning P&L / absolute sum of gross losing P&L.
+
+Below 1, the gross losses exceed the gross profits; at 1, they balance; above 1, the gross trading result is positive. That does not necessarily mean the strategy is profitable after costs. For net profit factor, subtract costs from each trade first, then group the positive and negative net outcomes. If there are no losing trades the ratio is undefined or conventionally infinite when profits are positive; it is not evidence of a perfect strategy.
+
+For example, imagine 100 equal-risk trades with 60 wins and 40 losses, each of +₹1,000 or −₹1,000. Gross profits are ₹60,000; gross losses are ₹40,000. Expectancy is +₹200 per trade and gross profit factor is 1.5. If the average round-trip cost is ₹100, net expectancy falls to ₹100 per trade, and total net profit is ₹10,000. The net profit factor in this two-outcome example is ₹54,000 / ₹44,000 ≈ 1.23.
+
+If starting capital is ₹1,00,000 and we keep risk fixed at ₹1,000 per trade, that simplified example ends at ₹1,10,000 after costs. This is arithmetic under assumed outcomes, not a forecast. It assumes capital remains available for each trade, no compounding and no larger-than-modelled losses.
+
+#### How do winners and losers add up?
+
+Try the interactive exercise on the website. Change the starting capital, number of trades, fixed rupee risk (1R), win rate, average win and loss in R, and round-trip cost in R. Compare gross and net expectancy, profit factor, break-even win rate, expected total costs and expected ending equity. The model is illustrative, with fixed risk and two possible outcomes. It does not simulate a sequence of trades, portfolio exposure, compounding, capital constraints or tail risk. Drawdown cannot be calculated from these inputs alone.
 
 ### Drawdown, concentration and liquidity
 
 Drawdown is the percentage decline from a previous portfolio peak. If equity moves from ₹100,000 to ₹110,000 to ₹88,000, drawdown from the peak is 20%, even though the loss from initial capital is 12%. Recovery to the peak requires 25%. Maximum drawdown is the worst such peak-to-trough loss in the measured history; it isn't a bound on future loss.
+
+#### Same result, very different experience
+
+Imagine two traders who start with ₹1,00,000. Both take ten trades, winning six and losing four. Each win makes ₹2,000 and each loss costs ₹2,000. Ignore costs and use a fixed rupee amount rather than compounding. Both end up with ₹1,04,000.
+
+But look at what happens along the way.
+
+![Two equity paths with the same ending value and different drawdowns](../images/risk-equity-paths.svg)
+
+| Metric | Trader A | Trader B |
+| --- | ---: | ---: |
+| Win rate | 60% | 60% |
+| Gross expectancy per trade | ₹400 | ₹400 |
+| Gross profit factor | 1.50 | 1.50 |
+| Gross profit | ₹4,000 | ₹4,000 |
+| Maximum drawdown | 1.96% | 8.00% |
+
+Trader A alternates wins and losses for the first eight trades, then wins twice. Trader B loses the first four trades before winning the next six. The maximum drawdown is calculated against each trader's own running peak, including starting equity. The curves are sampled after each trade; actual intratrade losses could be larger.
+
+Imagine being Trader B after the fourth trade. Would you still take the fifth trade? Would you question your strategy? Would you change your position size? There is a difference between knowing mathematically that a sequence of losses is possible and experiencing it with your own money.
+
+This connects directly to [the human side of trading](../../chapters/13-human-side.html#probability-learning-to-live-with-uncertainty). Learning to live with uncertainty, recognising progress beyond individual outcomes and developing trust in a tested process are part of managing risk. None of this means we should ignore evidence that a strategy has stopped working.
 
 Buying three companies in the same sector may give less diversification than buying three different sources of risk. Correlation measures linear co-movement, not causation; it can change during market stress. Portfolio risk depends on weights, individual volatility, covariances and nonlinear exposures. A portfolio can face a liquidity shock even if its historical return correlations were low.
 
@@ -967,6 +1055,20 @@ For example, if 99% one-day VaR is ₹10,000 under a particular model, it means 
 As context for Indian readers, SEBI reported in its [July 2024 study](https://www.sebi.gov.in/media-and-notifications/press-releases/jul-2024/sebi-study-finds-that-7-out-of-10-individual-intraday-traders-in-equity-cash-segment-make-losses_84948.html) that seven out of ten individual equity-cash intraday traders lost money in the studied population. Its [September 2024 study](https://www.sebi.gov.in/media-and-notifications/press-releases/sep-2024/updated-sebi-study-reveals-93-of-individual-traders-incurred-losses-in-equity-fando-between-fy22-and-fy24-aggregate-losses-exceed-1-8-lakh-crores-over-three-years_86906.html) reported losses for 93% of individual equity F&O traders over FY22–FY24. These are specific studies, not estimates of the probability of loss for every trader, instrument or swing strategy. They are a useful reminder of the difficulty and risk of real trading.
 
 **Try it:** Calculate expected net return for a 55% win rate, average win 3%, average loss 4% and round-trip cost 0.2%. Answer: −0.35% per trade. Next imagine losses are correlated across three positions. Which portfolio-level scenario could the per-trade calculation miss?
+
+### What should we try to improve?
+
+Suppose our strategy is profitable on 60% of trades, but we are not satisfied with the returns. Should we try to improve the win rate? Increase the average gain? Reduce the average loss? Or perhaps trade less often and reduce costs?
+
+These changes are not independent. Tightening a stop might reduce the average loss but also reduce the win rate. Increasing a target might increase the average win but reduce the number of trades that reach it. Taking more trades may increase costs or mean accepting weaker opportunities. Reducing a cost by using a different order type can introduce execution risk.
+
+This is where we return to [creating strategies](../../chapters/05-creating-strategies.html), [research](../../chapters/06-science-of-research.html), [testing and evaluations](../../chapters/07-testing-and-evaluations.html) and [observability](../../chapters/09-observability.html). Define the change, test it against a baseline with realistic costs and point-in-time data, and monitor how it behaves in live trading. Examine the sample size, different market conditions, the distribution of losses and whether a few unusually large winners explain most of the result. Compare performance outside the data used to design the strategy.
+
+There is no universally correct win rate, risk-reward ratio, profit factor or drawdown limit. Numbers such as a 40–60% win rate, a profit factor above 1.5, a drawdown below 10–15%, or risking 1% of capital on a trade can be useful examples, but they are not universal standards or recommendations. A suitable risk budget depends on the strategy, capital, liquidity, exposure and the losses you can afford. A historical positive expectancy is not proof of a future edge.
+
+If you are new to these concepts, revisit [the mathematics and finance foundations](../../chapters/02-foundations.html#probability-is-more-than-win-rate). The important question is not how many times we were right this week, but whether our entire process has a repeatable advantage after costs, with risk we can withstand.
+
+**Try it:** Start with 60% wins, a 1R average gain, a 1R average loss and costs of 0.1R per trade. Net expectancy is +0.1R. Now reduce the win rate to 40% and increase the average gain to 2R. Net expectancy is also +0.1R. Which would you prefer? What else would you need to know about losing streaks, drawdown, liquidity and the reliability of the estimates before deciding?
 
 ## 12. From research to trading: building a repeatable process
 
